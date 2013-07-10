@@ -47,7 +47,9 @@ This article describes how to obtain the axioms that connect these ontologies
 Links between Uberon and other AOs are stored as *bridge
 ontologies*. These all have ontology URIs of the form:
 
-```http://purl.obolibrary.org/obo/uberon/bridge/uberon-bridge-to-ONTOLOGY.owl```
+```
+http://purl.obolibrary.org/obo/uberon/bridge/uberon-bridge-to-ONTOLOGY.owl
+```
 
 Where ONTOLOGY is the official obolibrary ontology ID (i.e. the ontology namespace in lowercase).
 
