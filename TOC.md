@@ -1,55 +1,60 @@
 
 # Uberon Manual
 
+## User Docs
+
+ * [Using uberon for text mining](Using-uberon-for-text-mining)
+ * [Taxon constraints](Taxon-constraints)
+ * [inter anatomy ontology bridge ontologies](inter-anatomy-ontology-bridge-ontologies)
+ * [Multi species composite ontologies](Multi-species-composite-ontologies)
+ * [Multi species importer ontologies](Multi-species-importer-ontologies)
+ * [Class depictions](Class-depictions)
+ * [Connecting processes to anatomy](Connecting-processes-to-anatomy)
+
+## Editor Documentation
+
+ * [Editors guide](Editors-guide)
+ * [Continuous integration](Continuous-integration)
+
 ## Design Patterns
 
- * [Conflation vs discrimination Design Pattern](wiki/Conflation-vs-discrimination-Design-Pattern)
- * [Connectivity Design Pattern](wiki/Connectivity-Design-Pattern)
- * [Inter ontology disjointness Design Pattern](wiki/Inter-ontology-disjointness-Design-Pattern)
- * [Modeling articulations Design Pattern](wiki/Modeling-articulations-Design-Pattern)
- * [Modeling endochondral elements Design Pattern](wiki/Modeling-endochondral-elements-Design-Pattern)
- * [Modeling paired structures Design Pattern](wiki/Modeling-paired-structures-Design-Pattern)
- * [Part disjointness Design Pattern](wiki/Part-disjointness-Design-Pattern)
- * [Provenance Design Pattern](wiki/Provenance-Design-Pattern)
- * [Skeleton partonomy Design Pattern](wiki/Skeleton-partonomy-Design-Pattern)
- * [Connecting processes to anatomy](wiki/Connecting-processes-to-anatomy)
- * [Inferring part of relationships](wiki/Inferring-part-of-relationships)
- * [Evolutionary variability GCIs](wiki/Evolutionary-variability-GCIs)
+### Basic
 
-## Biology
+ * [Modeling endochondral elements Design Pattern](Modeling-endochondral-elements-Design-Pattern)
+ * [Inter ontology disjointness Design Pattern](Inter-ontology-disjointness-Design-Pattern)
+ * [Modeling articulations Design Pattern](Modeling-articulations-Design-Pattern)
+ * [Modeling paired structures Design Pattern](Modeling-paired-structures-Design-Pattern)
+ * [Provenance Design Pattern](Provenance-Design-Pattern)
+ * [Skeleton partonomy Design Pattern](Skeleton-partonomy-Design-Pattern)
+ * [Multiple inheritance](Multiple-inheritance)
 
- * [The axial skeleton](wiki/The-axial-skeleton)
- * [The digestive tract](wiki/The-digestive-tract)
- * [The neural crest](wiki/The-neural-crest)
- * [The skeletal system](wiki/The-skeletal-system)
- * [Subdivisions of the autopod](wiki/Subdivisions-of-the-autopod)
- * [Appendages and the appendicular skeleton](wiki/Appendages-and-the-appendicular-skeleton)
- * [Cranial terminology](wiki/Cranial-terminology)
+### Advanced
 
-## User Guide
+ * [Part disjointness Design Pattern](Part-disjointness-Design-Pattern)
+ * [Connectivity Design Pattern](Connectivity-Design-Pattern)
+ * [Inferring part of relationships](Inferring-part-of-relationships)
+ * [Evolutionary variability GCIs](Evolutionary-variability-GCIs)
+ * [Conflation vs discrimination Design Pattern](Conflation-vs-discrimination-Design-Pattern)
 
- * [Using uberon for text mining](wiki/Using-uberon-for-text-mining)
- * [Taxon constraints](wiki/Taxon-constraints)
- * [inter anatomy ontology bridge ontologies](wiki/inter-anatomy-ontology-bridge-ontologies)
+## About the representation of specific anatomical structures
+
+ * [The axial skeleton](The-axial-skeleton)
+ * [The digestive tract](The-digestive-tract)
+ * [The neural crest](The-neural-crest)
+ * [The skeletal system](The-skeletal-system)
+ * [Subdivisions of the autopod](Subdivisions-of-the-autopod)
+ * [Appendages and the appendicular skeleton](Appendages-and-the-appendicular-skeleton)
+ * [Cranial terminology](Cranial-terminology)
 
 ## Meta
 
- * [About this documentation](wiki/About-documentation)
- * [Multi species composite ontologies](wiki/Multi-species-composite-ontologies)
- * [Multi species importer ontologies](wiki/Multi-species-importer-ontologies)
-
-## Editors
-
- * [Editors guide](wiki/Editors-guide)
- * [Continuous integration](wiki/Continuous-integration)
- * [Class depictions](wiki/Class-depictions)
- * [Multiple inheritance](wiki/Multiple-inheritance)
+ * [About this documentation](About-documentation)
 
 ## Drafts
 
- * [Epithelial configurations](wiki/Epithelial-configurations)
- * [Modeling extraembryonic membranes](wiki/Modeling-extraembryonic-membranes)
- * [Modeling developmental stages](wiki/Modeling-developmental-stages)
+ * [Epithelial configurations](Epithelial-configurations)
+ * [Modeling extraembryonic membranes](Modeling-extraembryonic-membranes)
+ * [Modeling developmental stages](Modeling-developmental-stages)
 
 ## Commenting on these documents
 
