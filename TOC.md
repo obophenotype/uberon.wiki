@@ -1,45 +1,58 @@
 
 # Uberon Manual
 
-[click here](http://purl.obolibrary.org/obo/uberon/tracker/) to comment on this document. 
+## Design Patterns
 
-## Table of Contents
+ * [Conflation vs discrimination Design Pattern](wiki/Conflation-vs-discrimination-Design-Pattern)
+ * [Connectivity Design Pattern](wiki/Connectivity-Design-Pattern)
+ * [Inter ontology disjointness Design Pattern](wiki/Inter-ontology-disjointness-Design-Pattern)
+ * [Modeling articulations Design Pattern](wiki/Modeling-articulations-Design-Pattern)
+ * [Modeling endochondral elements Design Pattern](wiki/Modeling-endochondral-elements-Design-Pattern)
+ * [Modeling paired structures Design Pattern](wiki/Modeling-paired-structures-Design-Pattern)
+ * [Part disjointness Design Pattern](wiki/Part-disjointness-Design-Pattern)
+ * [Provenance Design Pattern](wiki/Provenance-Design-Pattern)
+ * [Skeleton partonomy Design Pattern](wiki/Skeleton-partonomy-Design-Pattern)
+ * [Connecting processes to anatomy](wiki/Connecting-processes-to-anatomy)
+ * [Inferring part of relationships](wiki/Inferring-part-of-relationships)
+ * [Evolutionary variability GCIs](wiki/Evolutionary-variability-GCIs)
 
-### biological_modeling
- * 0000001 [Epithelial configurations](http://purl.obolibrary.org/obo/uberon/references/reference_0000001) *(initial draft)*
- * 0000003 [Appendages and appendicular skeleton](http://purl.obolibrary.org/obo/uberon/references/reference_0000003) *(intermediate draft)*
- * 0000006 [Ontology schema for representing the cephalic region and postcranial axial skeletal system](http://purl.obolibrary.org/obo/uberon/references/reference_0000006) *(initial draft)*
- * 0000010 [Extraembryonic membranes](http://purl.obolibrary.org/obo/uberon/references/reference_0000010) *(initial draft)*
- * 0000019 [Autopod subdivisions](http://purl.obolibrary.org/obo/uberon/references/reference_0000019) *(initial draft)*
-### description_of_a_meeting
- * 0000002 [Phenotype RCN Neural Crest Meeting](http://purl.obolibrary.org/obo/uberon/references/reference_0000002) *(initial draft)*
- * 0000008 [Obo-anatomy call, 2012-08-17](http://purl.obolibrary.org/obo/uberon/references/reference_0000008) *(published)*
-### metadata_description
- * 0000000 [UDoc - the Uberon documentation system](http://purl.obolibrary.org/obo/uberon/references/reference_0000000) *(intermediate draft)*
- * 0000021 [Depictions of anatomical structures](http://purl.obolibrary.org/obo/uberon/references/reference_0000021) *(intermediate draft)*
- * 0000030 [Continuous integration](http://purl.obolibrary.org/obo/uberon/references/reference_0000030) *()*
- * 0000038 [Provenance of relationships in Uberon](http://purl.obolibrary.org/obo/uberon/references/reference_0000038) *()*
-### ontology_design_pattern
- * 0000004 [Mereotopological relations](http://purl.obolibrary.org/obo/uberon/references/reference_0000004) *(initial draft)*
- * 0000009 [Representing individual endochondral elements](http://purl.obolibrary.org/obo/uberon/references/reference_0000009) *(intermediate draft)*
- * 0000014 [Representation of paired structures](http://purl.obolibrary.org/obo/uberon/references/reference_0000014) *(intermediate draft)*
- * 0000015 [Automatic classification of skeleton partonomy](http://purl.obolibrary.org/obo/uberon/references/reference_0000015) *(intermediate draft)*
- * 0000016 [Inter-ontology disjointness axioms](http://purl.obolibrary.org/obo/uberon/references/reference_0000016) *(intermediate draft)*
- * 0000017 [Multiple inheritance in Uberon](http://purl.obolibrary.org/obo/uberon/references/reference_0000017) *(intermediate draft)*
- * 0000018 [Part-disjointness](http://purl.obolibrary.org/obo/uberon/references/reference_0000018) *(intermediate draft)*
- * 0000022 [Taxon constraints](http://purl.obolibrary.org/obo/uberon/references/reference_0000022) *(intermediate draft)*
- * 0000023 [Evolutionary variability and general class axioms](http://purl.obolibrary.org/obo/uberon/references/reference_0000023) *(initial draft)*
- * 0000025 [Skeletal system vs skeleton](http://purl.obolibrary.org/obo/uberon/references/reference_0000025) *()*
- * 0000032 [Automatic inference of part_of relationships](http://purl.obolibrary.org/obo/uberon/references/reference_0000032) *()*
- * 0000034 [Digestive tract](http://purl.obolibrary.org/obo/uberon/references/reference_0000034) *()*
- * 0000035 [Conflation and Discrimination](http://purl.obolibrary.org/obo/uberon/references/reference_0000035) *()*
- * 0000036 [Developmental stages](http://purl.obolibrary.org/obo/uberon/references/reference_0000036) *()*
- * 0000039 [Representation of joints/articulations](http://purl.obolibrary.org/obo/uberon/references/reference_0000039) *()*
-### ontology_usage_article
- * 0000024 [Connections between biological processes and anatomical structures](http://purl.obolibrary.org/obo/uberon/references/reference_0000024) *(intermediate draft)*
- * 0000026 [Inter anatomy ontology bridge module ontologies](http://purl.obolibrary.org/obo/uberon/references/reference_0000026) *()*
- * 0000027 [Multi-species importer ontologies](http://purl.obolibrary.org/obo/uberon/references/reference_0000027) *()*
- * 0000028 [Multi-species composite ontologies](http://purl.obolibrary.org/obo/uberon/references/reference_0000028) *()*
- * 0000037 [Synonyms in uberon](http://purl.obolibrary.org/obo/uberon/references/reference_0000037) *()*
-### spreadsheet_documentation
- * 0000007 [Vertebrate cranial terms](http://purl.obolibrary.org/obo/uberon/references/reference_0000007) *(peer reviewed)*
+## Biology
+
+ * [The axial skeleton](wiki/The-axial-skeleton)
+ * [The digestive tract](wiki/The-digestive-tract)
+ * [The neural crest](wiki/The-neural-crest)
+ * [The skeletal system](wiki/The-skeletal-system)
+ * [Subdivisions of the autopod](wiki/Subdivisions-of-the-autopod)
+ * [Appendages and the appendicular skeleton](wiki/Appendages-and-the-appendicular-skeleton)
+ * [Cranial terminology](wiki/Cranial-terminology)
+
+## User Guide
+
+ * [Using uberon for text mining](wiki/Using-uberon-for-text-mining)
+ * [Taxon constraints](wiki/Taxon-constraints)
+ * [inter anatomy ontology bridge ontologies](wiki/inter-anatomy-ontology-bridge-ontologies)
+
+## Meta
+
+ * [About this documentation](wiki/About-documentation)
+ * [Multi species composite ontologies](wiki/Multi-species-composite-ontologies)
+ * [Multi species importer ontologies](wiki/Multi-species-importer-ontologies)
+
+## Editors
+
+ * [Editors guide](wiki/Editors-guide)
+ * [Continuous integration](wiki/Continuous-integration)
+ * [Class depictions](wiki/Class-depictions)
+ * [Multiple inheritance](wiki/Multiple-inheritance)
+
+## Drafts
+
+ * [Epithelial configurations](wiki/Epithelial-configurations)
+ * [Modeling extraembryonic membranes](wiki/Modeling-extraembryonic-membranes)
+ * [Modeling developmental stages](wiki/Modeling-developmental-stages)
+
+## Commenting on these documents
+
+Questions or comments? [Use the
+tracker](http://purl.obolibrary.org/obo/uberon/tracker/) to comment.
+

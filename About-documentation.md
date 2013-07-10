@@ -1,4 +1,3 @@
-# UDoc - the Uberon documentation system
 
 
 
