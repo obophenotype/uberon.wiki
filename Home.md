@@ -4,4 +4,4 @@ Currently the main Uberon wiki is on the obo wiki, redirected to from here: http
 
 ## Editors
 
-See the [Editors guide](Editors-guide)
+See the [Editors guide](wiki/Editors-guide)
