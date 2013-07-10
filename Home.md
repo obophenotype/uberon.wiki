@@ -1,7 +1,10 @@
-Welcome to the uberon wiki!
 
-Currently the main Uberon wiki is on the obo wiki, redirected to from here: http://uberon.org
+We are in the midst of transitioning the documentation from mediawiki to here.
 
-## Editors
+ * Current documentation: http://uberon.org
+ * New documentation [Table of Contents](wiki/TOC)
 
-See the [Editors guide](wiki/Editors-guide)
+## Handy links
+
+ * [Issue Tracker](issues/)
+ * [GitHub Project Page]()
