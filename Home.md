@@ -1,4 +1,3 @@
-
 We are in the midst of transitioning the documentation from mediawiki to here.
 
  * Current documentation: http://uberon.org
@@ -7,4 +6,4 @@ We are in the midst of transitioning the documentation from mediawiki to here.
 ## Handy links
 
  * [Issue Tracker](issues/)
- * [GitHub Project Page]()
+ * [GitHub Project Page](/)
