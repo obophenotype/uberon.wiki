@@ -1,7 +1,6 @@
 # Multi-species composite ontologies
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000028](http://purl.obolibrary.org/obo/uberon/references/reference_0000028)
 
 Authors and contributors:
 

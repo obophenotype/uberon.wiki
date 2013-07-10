@@ -1,7 +1,6 @@
 # Extraembryonic membranes
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000010](http://purl.obolibrary.org/obo/uberon/references/reference_0000010)
 
 Status: [initial draft](http://purl.org/spar/pso/initial-draft)
 

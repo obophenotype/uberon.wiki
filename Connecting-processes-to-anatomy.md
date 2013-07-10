@@ -1,7 +1,6 @@
 # Connections between biological processes and anatomical structures
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000024](http://purl.obolibrary.org/obo/uberon/references/reference_0000024)
 
 Status: [intermediate draft](http://purl.org/spar/pso/intermediate-draft)
 

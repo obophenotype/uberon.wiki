@@ -1,7 +1,6 @@
 # Mereotopological relations
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000004](http://purl.obolibrary.org/obo/uberon/references/reference_0000004)
 
 Status: [initial draft](http://purl.org/spar/pso/initial-draft)
 

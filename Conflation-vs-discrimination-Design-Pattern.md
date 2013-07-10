@@ -1,7 +1,6 @@
 # Conflation and Discrimination
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000035](http://purl.obolibrary.org/obo/uberon/references/reference_0000035)
 
 Authors and contributors:
 

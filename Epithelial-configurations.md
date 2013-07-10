@@ -1,7 +1,6 @@
 # Epithelial configurations
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000001](http://purl.obolibrary.org/obo/uberon/references/reference_0000001)
 
 Status: [initial draft](http://purl.org/spar/pso/initial-draft)
 

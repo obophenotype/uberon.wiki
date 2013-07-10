@@ -1,7 +1,6 @@
 # Skeletal system vs skeleton
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000025](http://purl.obolibrary.org/obo/uberon/references/reference_0000025)
 
 Authors and contributors:
 

@@ -1,7 +1,6 @@
 # Obo-anatomy call, 2012-08-17
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000008](http://purl.obolibrary.org/obo/uberon/references/reference_0000008)
 
 Status: [published](http://purl.org/spar/pso/published)
 

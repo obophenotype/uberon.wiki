@@ -1,7 +1,6 @@
 # Inter anatomy ontology bridge module ontologies
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000026](http://purl.obolibrary.org/obo/uberon/references/reference_0000026)
 
 Authors and contributors:
 

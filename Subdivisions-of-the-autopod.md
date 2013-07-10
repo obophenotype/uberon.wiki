@@ -1,7 +1,6 @@
 # Autopod subdivisions
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000019](http://purl.obolibrary.org/obo/uberon/references/reference_0000019)
 
 Status: [initial draft](http://purl.org/spar/pso/initial-draft)
 

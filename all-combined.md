@@ -12,7 +12,6 @@ anatomy or anatomical systems are represented in the ontology
 ### The representation of epithelium morphotopology in ontologies
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000001](http://purl.obolibrary.org/obo/uberon/references/reference_0000001)
 
 Status: [initial draft](http://purl.org/spar/pso/initial-draft)
 
@@ -39,7 +38,6 @@ Document Type: biological_modeling
 ### Appendages and appendicular skeleton
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000003](http://purl.obolibrary.org/obo/uberon/references/reference_0000003)
 
 Status: [intermediate draft](http://purl.org/spar/pso/intermediate-draft)
 
@@ -64,7 +62,6 @@ Document Type: biological_modeling
 ### Ontology schema for representing the cephalic region and postcranial axial skeletal system
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000006](http://purl.obolibrary.org/obo/uberon/references/reference_0000006)
 
 Status: [initial draft](http://purl.org/spar/pso/initial-draft)
 
@@ -87,7 +84,6 @@ Document Type: biological_modeling
 ### Extraembryonic membranes
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000010](http://purl.obolibrary.org/obo/uberon/references/reference_0000010)
 
 Status: [initial draft](http://purl.org/spar/pso/initial-draft)
 
@@ -128,7 +124,6 @@ Table 5.4 from Kardong:
 ### Autopod subdivisions
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000019](http://purl.obolibrary.org/obo/uberon/references/reference_0000019)
 
 Status: [initial draft](http://purl.org/spar/pso/initial-draft)
 
@@ -180,7 +175,6 @@ This section contains documents describing the outcome of ontology content meeti
 ### Phenotype RCN Neural Crest Meeting
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000002](http://purl.obolibrary.org/obo/uberon/references/reference_0000002)
 
 Status: [initial draft](http://purl.org/spar/pso/initial-draft)
 
@@ -204,7 +198,6 @@ The neural crest workshop consists of a combination of domain experts with a var
 ### Obo-anatomy call, 2012-08-17
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000008](http://purl.obolibrary.org/obo/uberon/references/reference_0000008)
 
 Status: [published](http://purl.org/spar/pso/published)
 
@@ -239,7 +232,6 @@ in Uberon. This includes:
 ### UDoc - the Uberon documentation system
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000000](http://purl.obolibrary.org/obo/uberon/references/reference_0000000)
 
 Status: [intermediate draft](http://purl.org/spar/pso/intermediate-draft)
 
@@ -399,7 +391,6 @@ literate programming ideas to ontologies.
 ### Depictions of anatomical structures
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000021](http://purl.obolibrary.org/obo/uberon/references/reference_0000021)
 
 Status: [intermediate draft](http://purl.org/spar/pso/intermediate-draft)
 
@@ -478,7 +469,6 @@ this section describes templates or design patterns that are applied repeatedly 
 ### Mereotopology Axioms in Anatomy Ontologies
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000004](http://purl.obolibrary.org/obo/uberon/references/reference_0000004)
 
 Status: [initial draft](http://purl.org/spar/pso/initial-draft)
 
@@ -501,7 +491,6 @@ Document Type: ontology_design_pattern
 ### Representing individual endochondral elements
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000009](http://purl.obolibrary.org/obo/uberon/references/reference_0000009)
 
 Status: [intermediate draft](http://purl.org/spar/pso/intermediate-draft)
 
@@ -557,7 +546,6 @@ This means that there is no need for assertion under endochondral bone
 ### Representation of paired structures
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000014](http://purl.obolibrary.org/obo/uberon/references/reference_0000014)
 
 Status: [intermediate draft](http://purl.org/spar/pso/intermediate-draft)
 
@@ -618,7 +606,6 @@ Errors can automatically be detected for example if there is a class
 ### Automatic classification of skeleton partonomy
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000015](http://purl.obolibrary.org/obo/uberon/references/reference_0000015)
 
 Status: [intermediate draft](http://purl.org/spar/pso/intermediate-draft)
 
@@ -685,7 +672,6 @@ both approaches:
 ### Inter-ontology disjointness axioms
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000016](http://purl.obolibrary.org/obo/uberon/references/reference_0000016)
 
 Status: [intermediate draft](http://purl.org/spar/pso/intermediate-draft)
 
@@ -728,7 +714,6 @@ not spatial disjointness.
 ### Multiple inheritance in Uberon
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000017](http://purl.obolibrary.org/obo/uberon/references/reference_0000017)
 
 Status: [intermediate draft](http://purl.org/spar/pso/intermediate-draft)
 
@@ -796,7 +781,6 @@ separate issue to asserted multiple inheritance.
 ### Part-disjointness
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000018](http://purl.obolibrary.org/obo/uberon/references/reference_0000018)
 
 Status: [intermediate draft](http://purl.org/spar/pso/intermediate-draft)
 
@@ -912,7 +896,6 @@ creating axioms of the form 'X part_of some X' in an unreleased
 ### Notes on autopod terminology
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000019](http://purl.obolibrary.org/obo/uberon/references/reference_0000019)
 
 Status: [initial-draft](http://purl.org/spar/pso/initial-draft)
 
@@ -960,7 +943,6 @@ This second hierarchy is consistent with the first, but includes an additional m
 ### Taxon constraints
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000022](http://purl.obolibrary.org/obo/uberon/references/reference_0000022)
 
 Status: [intermediate draft](http://purl.org/spar/pso/intermediate-draft)
 
@@ -1024,7 +1006,6 @@ valid taxon constraint despire the presence of polydactlyous humans.
 ### Evolutionary variability and general class axioms
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000023](http://purl.obolibrary.org/obo/uberon/references/reference_0000023)
 
 Status: [initial draft](http://purl.org/spar/pso/initial-draft)
 
@@ -1107,7 +1088,6 @@ possibly confuse some obo tools.
 ### Skeletal system vs skeleton
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000025](http://purl.obolibrary.org/obo/uberon/references/reference_0000025)
 
 Authors and contributors:
 
@@ -1178,7 +1158,6 @@ This sections contains articles on how Uberon is applied and used
 ### Connections between biological processes and anatomical structures
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000024](http://purl.obolibrary.org/obo/uberon/references/reference_0000024)
 
 Status: [intermediate draft](http://purl.org/spar/pso/intermediate-draft)
 
@@ -1246,7 +1225,6 @@ Uberon
 ### Inter anatomy ontology bridge module ontologies
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000026](http://purl.obolibrary.org/obo/uberon/references/reference_0000026)
 
 Authors and contributors:
 
@@ -1355,7 +1333,6 @@ In the future
 ### Multi-species importer ontologies
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000027](http://purl.obolibrary.org/obo/uberon/references/reference_0000027)
 
 Authors and contributors:
 
@@ -1442,7 +1419,6 @@ is the same)
 ### Multi-species composite ontologies
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000028](http://purl.obolibrary.org/obo/uberon/references/reference_0000028)
 
 Authors and contributors:
 
@@ -1527,7 +1503,6 @@ A composite ontology can be used in conjunctions with ontology bridging axioms
 ### Vertebrate cranial terms
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000007](http://purl.obolibrary.org/obo/uberon/references/reference_0000007)
 
 Status: [peer reviewed](http://purl.org/spar/pso/peer-reviewed)
 

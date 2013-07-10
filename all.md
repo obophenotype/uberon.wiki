@@ -3,7 +3,6 @@
 ## UDoc - the Uberon documentation system
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000000](http://purl.obolibrary.org/obo/uberon/references/reference_0000000)
 
 Authors and contributors:
 
@@ -154,7 +153,6 @@ literate programming ideas to ontologies.
 ## The representation of epithelium morphotopology in ontologies
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000001](http://purl.obolibrary.org/obo/uberon/references/reference_0000001)
 
 Authors and contributors:
 
@@ -179,7 +177,6 @@ Document Type: biological_modeling
 ## Phenotype RCN Neural Crest Meeting
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000002](http://purl.obolibrary.org/obo/uberon/references/reference_0000002)
 
 Authors and contributors:
 
@@ -201,7 +198,6 @@ The neural crest workshop consists of a combination of domain experts with a var
 ## Appendages and appendicular skeleton
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000003](http://purl.obolibrary.org/obo/uberon/references/reference_0000003)
 
 Authors and contributors:
 
@@ -224,7 +220,6 @@ Document Type: biological_modeling
 ## Mereotopology Axioms in Anatomy Ontologies
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000004](http://purl.obolibrary.org/obo/uberon/references/reference_0000004)
 
 Authors and contributors:
 
@@ -245,7 +240,6 @@ Document Type: ontology_design_pattern
 ## Ontology schema for representing the cephalic region and postcranial axial skeletal system
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000006](http://purl.obolibrary.org/obo/uberon/references/reference_0000006)
 
 Authors and contributors:
 
@@ -266,7 +260,6 @@ Document Type: biological_modeling
 ## Vertebrate cranial terms
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000007](http://purl.obolibrary.org/obo/uberon/references/reference_0000007)
 
 Authors and contributors:
 
@@ -289,7 +282,6 @@ Document Type: spreadsheet_documentation
 ## Obo-anatomy call, 2012-08-17
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000008](http://purl.obolibrary.org/obo/uberon/references/reference_0000008)
 
 Authors and contributors:
 
@@ -312,7 +304,6 @@ Decisions reached about axial skeleton: bless a 3 level division into cranial, a
 ## Representing individual endochondral elements
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000009](http://purl.obolibrary.org/obo/uberon/references/reference_0000009)
 
 Authors and contributors:
 
@@ -366,7 +357,6 @@ This means that there is no need for assertion under endochondral bone
 ## Modeling extraembryonic membranes
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000010](http://purl.obolibrary.org/obo/uberon/references/reference_0000010)
 
 Authors and contributors:
 
@@ -405,7 +395,6 @@ Table 5.4 from Kardong:
 ## Representation of paired structures
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000014](http://purl.obolibrary.org/obo/uberon/references/reference_0000014)
 
 Authors and contributors:
 
@@ -464,7 +453,6 @@ Errors can automatically be detected for example if there is a class
 ## Automatic classification of skeleton partonomy
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000015](http://purl.obolibrary.org/obo/uberon/references/reference_0000015)
 
 Authors and contributors:
 
@@ -529,7 +517,6 @@ both approaches:
 ## Inter-ontology disjointness axioms
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000016](http://purl.obolibrary.org/obo/uberon/references/reference_0000016)
 
 Authors and contributors:
 
@@ -570,7 +557,6 @@ not spatial disjointness.
 ## Multiple inheritance in Uberon
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000017](http://purl.obolibrary.org/obo/uberon/references/reference_0000017)
 
 Authors and contributors:
 
@@ -636,7 +622,6 @@ separate issue to asserted multiple inheritance.
 ## Part-disjointness
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000018](http://purl.obolibrary.org/obo/uberon/references/reference_0000018)
 
 Authors and contributors:
 
@@ -750,7 +735,6 @@ creating axioms of the form 'X part_of some X' in an unreleased
 ## Notes on autopod terminology
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000019](http://purl.obolibrary.org/obo/uberon/references/reference_0000019)
 
 Authors and contributors:
 
@@ -796,7 +780,6 @@ This second hierarchy is consistent with the first, but includes an additional m
 ## Image depictions of classes
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000021](http://purl.obolibrary.org/obo/uberon/references/reference_0000021)
 
 Authors and contributors:
 
@@ -867,7 +850,6 @@ photographs). We will also make use of other properties, including:
 ## Taxon constraints
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000022](http://purl.obolibrary.org/obo/uberon/references/reference_0000022)
 
 Authors and contributors:
 
@@ -929,7 +911,6 @@ valid taxon constraint despire the presence of polydactlyous humans.
 ## Taxon-specific general class axioms
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000023](http://purl.obolibrary.org/obo/uberon/references/reference_0000023)
 
 Authors and contributors:
 
@@ -948,7 +929,6 @@ Document Type: ontology_design_pattern
 ## Connections between biological processes and anatomical structures
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000024](http://purl.obolibrary.org/obo/uberon/references/reference_0000024)
 
 Authors and contributors:
 

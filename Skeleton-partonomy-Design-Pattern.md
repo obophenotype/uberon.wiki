@@ -1,7 +1,6 @@
 # Automatic classification of skeleton partonomy
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000015](http://purl.obolibrary.org/obo/uberon/references/reference_0000015)
 
 Status: [intermediate draft](http://purl.org/spar/pso/intermediate-draft)
 

@@ -1,7 +1,6 @@
 # Appendages and appendicular skeleton
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000003](http://purl.obolibrary.org/obo/uberon/references/reference_0000003)
 
 Status: [intermediate draft](http://purl.org/spar/pso/intermediate-draft)
 

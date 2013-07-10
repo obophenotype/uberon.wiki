@@ -1,7 +1,6 @@
 # Multi-species importer ontologies
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000027](http://purl.obolibrary.org/obo/uberon/references/reference_0000027)
 
 Authors and contributors:
 

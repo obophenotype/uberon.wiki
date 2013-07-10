@@ -1,7 +1,6 @@
 # Evolutionary variability and general class axioms
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000023](http://purl.obolibrary.org/obo/uberon/references/reference_0000023)
 
 Status: [initial draft](http://purl.org/spar/pso/initial-draft)
 

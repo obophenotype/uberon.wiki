@@ -1,7 +1,6 @@
 # Continuous integration
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000030](http://purl.obolibrary.org/obo/uberon/references/reference_0000030)
 
 Authors and contributors:
 

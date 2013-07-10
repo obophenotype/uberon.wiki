@@ -1,7 +1,6 @@
 # Representing individual endochondral elements
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000009](http://purl.obolibrary.org/obo/uberon/references/reference_0000009)
 
 Status: [intermediate draft](http://purl.org/spar/pso/intermediate-draft)
 

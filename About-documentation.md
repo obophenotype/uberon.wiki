@@ -1,7 +1,6 @@
 # UDoc - the Uberon documentation system
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000000](http://purl.obolibrary.org/obo/uberon/references/reference_0000000)
 
 Status: [intermediate draft](http://purl.org/spar/pso/intermediate-draft)
 

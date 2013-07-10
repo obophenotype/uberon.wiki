@@ -1,7 +1,6 @@
 # Inter-ontology disjointness axioms
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000016](http://purl.obolibrary.org/obo/uberon/references/reference_0000016)
 
 Status: [intermediate draft](http://purl.org/spar/pso/intermediate-draft)
 

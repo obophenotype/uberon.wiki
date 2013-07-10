@@ -1,7 +1,6 @@
 # Digestive tract
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000034](http://purl.obolibrary.org/obo/uberon/references/reference_0000034)
 
 Authors and contributors:
 

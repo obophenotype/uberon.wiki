@@ -1,7 +1,6 @@
 # Automatic inference of part_of relationships
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000032](http://purl.obolibrary.org/obo/uberon/references/reference_0000032)
 
 Authors and contributors:
 

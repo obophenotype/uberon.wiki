@@ -1,7 +1,6 @@
 # Phenotype RCN Neural Crest Meeting
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000002](http://purl.obolibrary.org/obo/uberon/references/reference_0000002)
 
 Status: [initial draft](http://purl.org/spar/pso/initial-draft)
 

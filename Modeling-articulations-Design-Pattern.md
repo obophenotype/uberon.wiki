@@ -1,7 +1,6 @@
 # Representation of joints/articulations
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000039](http://purl.obolibrary.org/obo/uberon/references/reference_0000039)
 
 Authors and contributors:
 

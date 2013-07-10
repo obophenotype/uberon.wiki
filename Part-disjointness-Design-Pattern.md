@@ -1,7 +1,6 @@
 # Part-disjointness
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000018](http://purl.obolibrary.org/obo/uberon/references/reference_0000018)
 
 Status: [intermediate draft](http://purl.org/spar/pso/intermediate-draft)
 

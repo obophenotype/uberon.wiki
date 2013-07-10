@@ -1,7 +1,6 @@
 # Representation of paired structures
 
 
-Permanent URL: [http://purl.obolibrary.org/obo/uberon/references/reference_0000014](http://purl.obolibrary.org/obo/uberon/references/reference_0000014)
 
 Status: [intermediate draft](http://purl.org/spar/pso/intermediate-draft)
 
