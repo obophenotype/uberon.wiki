@@ -19,11 +19,6 @@ Document Type: biological_modeling
 Table 5.4 from Kardong:
 
 
-| Tables        | Are           | Cool |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
 
 
 | Group      | `Amnion`      | Chorion       | Allantois | Yolk Sac | Respiratory membrane |
