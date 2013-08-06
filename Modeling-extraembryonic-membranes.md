@@ -1,10 +1,5 @@
 # Extraembryonic membranes
 
-| Tables        | Are           | Cool |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
 
 
 Status: [initial draft](http://purl.org/spar/pso/initial-draft)
@@ -23,8 +18,16 @@ Document Type: biological_modeling
 
 Table 5.4 from Kardong:
 
+
+| Tables        | Are           | Cool |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
+
 | Group      | `Amnion`      | Chorion       | Allantois | Yolk Sac | Respiratory membrane |
-|------------+---------------+---------------+-----------+----------+----------------------|
+|------------|:-------------:|:--------------|-----------|----------|----------------------|
 | Birds      | Ec, SomM      | Ec, SomM      | En, SplM  | En, SplM | Ch, A                |
 | Reptiles   | Ec, SomM      | Ec, SomM      | En, SplM  | En, SplM | Ch, A                |
 | Monotremes | Ec, SomM      | Ec, SomM      | En, SplM  | En, SplM | Ch, A                |
