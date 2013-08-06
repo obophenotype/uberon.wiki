@@ -18,13 +18,13 @@ Document Type: biological_modeling
 
 Table 5.4 from Kardong:
 
-    | Group      | `Amnion`      | Chorion       | Allantois | Yolk Sac | Respiratory membrane |
-    |------------+---------------+---------------+-----------+----------+----------------------|
-    | Birds      | Ec, SomM      | Ec, SomM      | En, SplM  | En, SplM | Ch, A                |
-    | Reptiles   | Ec, SomM      | Ec, SomM      | En, SplM  | En, SplM | Ch, A                |
-    | Monotremes | Ec, SomM      | Ec, SomM      | En, SplM  | En, SplM | Ch, A                |
-    | Marsupials | Ec, SomM      | Ec, SomM      | En, SplM  | En, SplM | Ch, splpl            |
-    | Placentals | Ec (tr), SomM | Ec (tr), SomM | En, SplM  | En, SplM | Ch, A                |
+| Group      | `Amnion`      | Chorion       | Allantois | Yolk Sac | Respiratory membrane |
+|------------+---------------+---------------+-----------+----------+----------------------|
+| Birds      | Ec, SomM      | Ec, SomM      | En, SplM  | En, SplM | Ch, A                |
+| Reptiles   | Ec, SomM      | Ec, SomM      | En, SplM  | En, SplM | Ch, A                |
+| Monotremes | Ec, SomM      | Ec, SomM      | En, SplM  | En, SplM | Ch, A                |
+| Marsupials | Ec, SomM      | Ec, SomM      | En, SplM  | En, SplM | Ch, splpl            |
+| Placentals | Ec (tr), SomM | Ec (tr), SomM | En, SplM  | En, SplM | Ch, A                |
 
  * Ec = Ectoderm
  * SomM = Somatic mesoderm
