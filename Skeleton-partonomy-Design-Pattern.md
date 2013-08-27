@@ -45,6 +45,16 @@ create these for every skeletal subdivsion, such that we have:
 
 It is important that X is the organism subdivision here.
 
+## Generalized Solution
+
+The generalized solution is to create an element grouping class (e.g. bone, or more generally, skeletal element, or a specific element type, such as fin radial or autopod phalanx) for every skeletal subdivision.
+
+ 1. `LOCATION ELEMENT` EquivalentTo `ELEMENT` and part_of some `LOCATION`
+ 2. `ELEMENT` SubClassOf some `skeletal element`
+ 3. `LOCATION skeletal element` EquivalentTo `skeletal element` and part_of some `LOCATION`
+ 4. `LOCATION skeletal element` SubClassOf part_of some `LOCATION`
+
+
 ## Alternatives
 
 One alternative is to use an actual GCI. Here we 'unfold' axioms 3 and
