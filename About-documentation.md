@@ -59,7 +59,7 @@ ontogenesis articles, textbooks, etc.
 
 We are experimenting with modeling the documentation directly in RDF
 and having them available as part of the ontology. This metamodel is
-described in [Documentation-metamodel].
+described in [metamodel](Documentation-metamodel).
 
 
 
