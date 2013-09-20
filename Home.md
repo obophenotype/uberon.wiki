@@ -3,7 +3,7 @@
 We are in the midst of transitioning the documentation from mediawiki to here.
 
  * Current documentation: http://uberon.org
- * New documentation [Table of Contents](wiki/TOC)
+ * Manual (new) [Manual](Manual)
 
 ## Handy links
 
