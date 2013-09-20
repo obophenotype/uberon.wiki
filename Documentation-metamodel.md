@@ -1,5 +1,4 @@
-
-Status: [intermediate draft](http://purl.org/spar/pso/intermediate-draft)
+Status: [intermediate draft](http://purl.org/spar/pso/intermediate-draft) / proposal
 
 Authors and contributors:
 
@@ -9,13 +8,18 @@ Date: 2012
 
 Document Type: metadata_description
 
-See: https://github.com/obophenotype/uberon/issues/301
+## History
 
+See: https://github.com/obophenotype/uberon/issues/301
 
 ## Summary
 
-This article describes the inline documentation system used by
-Uberon. The article is itself a component of the system.
+This article describes a proposed inline documentation system used by
+Uberon. The article is intended to be a component of the system.
+
+Note this system was originally implemented in 2012 and abandoned as being too hard to maintain. See [301](https://github.com/obophenotype/uberon/issues/301) for details.
+
+We may try and resurrect parts of the system, and derive the RDF from the wiki, using the model described here.
 
 ## Background
 
@@ -26,7 +30,7 @@ the ontology.
 
 ## Embedded documentation
 
-This ontology aims to be as self-documenting as possible. In addition
+The goal is for an ontology to be as self-documenting as possible. In addition
 to the standard metadata associated with each class, we embed articles
 in the ontology. These articles may describe abstract design patterns
 or templates that are repeated throughout the ontology, or the
@@ -85,12 +89,6 @@ property connects the two.
 Sometimes it may be more appropriate to link an axiom annotation to an
 article.
 
-## Referencing external sources
-
-It is not always appropriate to cram everything into a single article
-that is embedded in the ontology. The seeAlso property can be used to
-connect out to googledocs, spreadsheets, ontogenesis articles,
-textbooks, etc.
 
 ## Viewing articles
 
@@ -132,7 +130,7 @@ from this file.
 
 ## Implementation
 
-The current implementation is somewhat ad-hoc and may be replaced.
+The current implementation has been abandoned, but we retain a description of it here:
 
 The references-edit.omn is translated to an rdf/owl ontology -
 [references.owl](http://purl.obolibrary.org/obo/uberon/references.owl)
