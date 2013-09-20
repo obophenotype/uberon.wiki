@@ -61,6 +61,4 @@ We are experimenting with modeling the documentation directly in RDF
 and having them available as part of the ontology. This metamodel is
 described in [metamodel](Documentation-metamodel).
 
-
-
-
+Note that the current wiki was derived from this metamodel - see [issue 301](https://github.com/obophenotype/uberon/issues/301) for history
