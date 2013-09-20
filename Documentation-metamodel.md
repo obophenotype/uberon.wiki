@@ -1,6 +1,4 @@
 
-
-
 Status: [intermediate draft](http://purl.org/spar/pso/intermediate-draft)
 
 Authors and contributors:
@@ -10,6 +8,8 @@ Authors and contributors:
 Date: 2012
 
 Document Type: metadata_description
+
+See: https://github.com/obophenotype/uberon/issues/301
 
 
 ## Summary
