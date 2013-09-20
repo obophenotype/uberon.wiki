@@ -1,6 +1,4 @@
 
-# Uberon Manual
-
 ## User Docs
 
  * [Using uberon for text mining](Using-uberon-for-text-mining)
