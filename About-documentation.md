@@ -34,6 +34,8 @@ Each document is stored in markdown ".md" format, and can be edited
 via the github web interface or by checking out the files from github
 and editing locally.
 
+For now every article should be linked from the [TOC](TOC) - in future this may be automated.
+
 ## Automatic content generation
 
 One goal of this system to is have automated agents adding and repairing articles.
