@@ -34,6 +34,16 @@ Each document is stored in markdown ".md" format, and can be edited
 via the github web interface or by checking out the files from github
 and editing locally.
 
+## Automatic content generation
+
+One goal of this system to is have automated agents adding and repairing articles.
+
+Each ontology term mentioned in an article should be linked to its purl. If a term is enclosed in backticks (e.g. `foo`) then an agent should replace this with a link to the purl (not yet implemented).
+
+Also, if an ontology class references an article, then the reverse link should be added to the article (TODO).
+
+Certain kinds of articles can be generated automatically from queries. E.g. lists of all bones.
+
 ## Connecting articles to ontology elements
 
 Each article can be referenced multiple times in the main ontology, in
