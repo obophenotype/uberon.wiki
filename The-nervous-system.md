@@ -19,6 +19,8 @@ Status: draft
 
 ...
 
+(write something about challenges here. We have a handful of cross-metazoan classes, and numerous cross-vertebrate classes)
+
 ## Provenance
 
 ...
