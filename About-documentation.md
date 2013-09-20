@@ -1,7 +1,10 @@
 
 
+Status: OBSOLETE
 
-Status: [intermediate draft](http://purl.org/spar/pso/intermediate-draft)
+See: https://github.com/obophenotype/uberon/issues/301
+
+Original outdated material follows....
 
 Authors and contributors:
 
