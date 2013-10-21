@@ -56,7 +56,7 @@ You can see the only_in_taxon constraints for a class by navigating to that clas
 
 Seeing the never_in_taxon constraints is more difficult - these are expanded to [General Class Inclusion Axioms]. Click on the taxon of interest, and view the "usage" tab. For example, the structures that are never present in Homo sapiens:
 
-!(http://purl.obolibrary.org/obo/uberon/images/screenshot-never-in-Homo.png)[screenshot]
+![screenshot](http://purl.obolibrary.org/obo/uberon/images/screenshot-never-in-Homo.png)
 
 What is being said here is that the intersection of the set `placenta labyrinth` and the set of things in Homo sapiens is the empty set.
 
