@@ -50,8 +50,17 @@ Taxon constraints should be understood to refer to reference members
 of species. For example, 'digit 6 never_in_taxon Homo sapiens' is a
 valid taxon constraint despire the presence of polydactlyous humans.
 
+## Viewing in Protege
 
+You can see the only_in_taxon constraints for a class by navigating to that class in Protege. You will also see any inherited constraints under the "anonymous ancestors" view.
 
+Seeing the never_in_taxon constraints is more difficult - these are expanded to [General Class Inclusion Axioms]. Click on the taxon of interest, and view the "usage" tab. For example, the structures that are never present in Homo sapiens:
+
+![screenshot](http://purl.obolibrary.org/obo/uberon/images/screenshot-never-in-Homo.png)
+
+What is being said here is that the intersection of the set `placenta labyrinth` and the set of things in Homo sapiens is the empty set.
+
+Note this won't show inherited never_in constraints - however, the reasoner will detect these.
 ## See Also:
  * [http://purl.obolibrary.org/obo/uberon/references/reference_0000023](http://purl.obolibrary.org/obo/uberon/references/reference_0000023)
  * [http://genomebiology.com/2012/13/1/R5](http://genomebiology.com/2012/13/1/R5)
