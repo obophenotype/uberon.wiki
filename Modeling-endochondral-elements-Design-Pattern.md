@@ -26,7 +26,7 @@ Classes representing individual endochondral elements should *typically* conform
 
  * X element
      * X bone
-     * X cartilage
+     * X cartilage (condensation)
      * X pre-cartilage condensation
 
 Not all classes need be materialized in the ontology.
@@ -42,13 +42,19 @@ The ontology should contain the axiom:
 
 This means that there is no need for assertion under endochondral bone
 
+## Equivalence Axioms
+
+TBD. Use PATO? Or directly use composition relation and tissue?
+
 ## Exceptions
 
- * There need not be a 1:1 correspondence between a bone and it's cartilage precursor
+ * There need not be a 1:1 correspondence between a bone and it's cartilage precursor. cf fusion/merging during development.
 
 ## Open questions
 
- * Should there be a 4th subclass for elements whose end-state is cartilage; these are past the condensation stage
+ * Should there be a 4th subclass for elements whose end-state is cartilage; these are past the condensation stage  -- see [issue 382](https://github.com/obophenotype/uberon/issues/382)
+     * option 1 : we merge the concepts of cartilage element (sensu TAO-like terms) and cartilage condensation (sensu EMAPA/EHDAA2-like terms)
+     * option 2 : we model cartilage element and cartilage condensation as separate classes. Relationships TBD.
  * Is develops_from appropriate? Depends how definition relations to cells
  * Should classes for ossification centers be materialized? If so, how does this relate to the above
  * Mixed endochondral/membrane bones
