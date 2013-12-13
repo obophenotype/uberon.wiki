@@ -25,8 +25,8 @@ Early draft to demonstrate markdown embedded in ontology.
 Classes representing individual endochondral elements should *typically* conform to the following hierarchy:
 
  * X element
-     * X bone
-     * X cartilage (condensation)
+     * X bone element
+     * X cartilage element (condensation)
      * X pre-cartilage condensation
 
 Not all classes need be materialized in the ontology.
