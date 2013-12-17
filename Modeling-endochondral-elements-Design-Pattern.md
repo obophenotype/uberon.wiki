@@ -33,9 +33,11 @@ With X bone developing from X cartilage
 
 The mammalian embryonic ontologies (EMAPA, EHDAA2) do not implement "element" grouping classes, and instead have the following lineage ([develops_from]) hierarchy :
 
- * X pre-cartilage
-    * <-- X cartilage(nous) condensation
-       * <-- X
+ * X pre-cartilage _subclass of_ pre-cartilage
+    * <-- X cartilage(nous) condensation _subclass of_ cartilage condensation
+       * <-- X _subclass of_ bone
+
+Typically the last stage is omitted as EMAPA and EHDAA2 do not extend temporally far enough. Note also that the develops_from is not asserted in EMAPA.
 
 ## Template
 
