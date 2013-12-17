@@ -39,6 +39,8 @@ The mammalian embryonic ontologies (EMAPA, EHDAA2) do not implement "element" gr
 
 Typically the last stage is omitted as EMAPA and EHDAA2 do not extend temporally far enough. Note also that the develops_from is not asserted in EMAPA.
 
+When the mature structure is cartilage (e.g. cricoid), this is also represented as a cartilage condensation
+
 ## Template
 
 Classes representing individual endochondral elements should *typically* conform to the following hierarchy:
