@@ -1,4 +1,3 @@
-
 Status: [intermediate draft](http://purl.org/spar/pso/intermediate-draft)
 
 Authors and contributors:
@@ -35,7 +34,7 @@ The mammalian embryonic ontologies (EMAPA, EHDAA2) do not implement "element" gr
 
  * X pre-cartilage _subclass of_ pre-cartilage
     * <-- X cartilage(nous) condensation _subclass of_ cartilage condensation
-       * <-- X _subclass of_ bone element
+       * <-- X bone _subclass of_ bone element
 
 Typically the last stage is omitted as EMAPA and EHDAA2 do not extend temporally far enough. Note also that the develops_from is not asserted in EMAPA.
 
@@ -82,6 +81,20 @@ The definition of this relation is such that the triad is mutually disjoint. Mix
 ### Exceptions
 
  * There need not be a 1:1 correspondence between a bone and it's cartilage precursor. cf fusion/merging during development.
+
+### Terminological issue
+
+Terms such as 'femur' may be ambiguous w.r.t whether they refer to the element or the bone.
+
+We generally prefer explicit names, but this may not be implemented universally
+
+### Primacy of definitions
+
+We would prefer not to repeat text definitions.
+
+One option is to have the bone definition be primary, and define other classes in reference to this.
+
+We are leaning towards moving the core definition to the element, and making the definition for the subclasses trivially follow the parent, directly mirroring the OWL equivalence axiom.
 
 ### Open questions
 
