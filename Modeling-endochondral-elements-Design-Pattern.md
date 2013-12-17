@@ -35,48 +35,61 @@ The mammalian embryonic ontologies (EMAPA, EHDAA2) do not implement "element" gr
 
  * X pre-cartilage _subclass of_ pre-cartilage
     * <-- X cartilage(nous) condensation _subclass of_ cartilage condensation
-       * <-- X _subclass of_ bone
+       * <-- X _subclass of_ bone element
 
 Typically the last stage is omitted as EMAPA and EHDAA2 do not extend temporally far enough. Note also that the develops_from is not asserted in EMAPA.
 
-When the mature structure is cartilage (e.g. cricoid), this is also represented as a cartilage condensation
+When the mature structure is cartilage (e.g. cricoid), this is also represented as a cartilage condensation.
 
-## Template
+There may be exceptions to the above (e.g. due to fusion/splits during development)
 
-Classes representing individual endochondral elements should *typically* conform to the following hierarchy:
+### Challenge
+
+integrate these two approaches
+
+## Solution
+
+### Class hierarchy
+
+We use the following subclass hierarchy template:
 
  * X element
      * X bone element
-     * X cartilage element (condensation)
+     * X cartilage element
      * X pre-cartilage condensation
 
 Not all classes need be materialized in the ontology.
+
+### Develops from axioms
 
 Where classes are materialized, the following axioms should be created:
 
  * 'X cartilage condensation' SubClassOf  develops_from some 'X pre-cartilage condensation'
  * 'X bone' SubClassOf develops_from some 'X cartilage condensation'
 
-The ontology should contain the axiom:
 
- * 'endochondral bone' EquivalentTo bone and develops_from some 'cartilage condensation'
+### Equivalence Axioms
 
-This means that there is no need for assertion under endochondral bone
+We currently use composition as a differentia:
 
-## Equivalence Axioms
+ * X element
+     * X bone element _EquivalentTo_ 'X element' and composed_primarily_of 'bone tissue'
+     * X cartilage element _EquivalentTo_ 'X element' and composed_primarily_of 'cartilage tissue'
+     * X pre-cartilage condensation _EquivalentTo_ 'X element' and composed_primarily_of 'pre-cartilage tissue'
 
-TBD. Use PATO? Or directly use composition relation and tissue?
+The definition of this relation is such that the triad is mutually disjoint. Mixed elements are allowed, they either fall into a single class (if >50% of their tissue is of the requisite type) or they are simply classified under 'element'
 
-## Exceptions
+### Exceptions
 
  * There need not be a 1:1 correspondence between a bone and it's cartilage precursor. cf fusion/merging during development.
 
-## Open questions
+### Open questions
 
- * Should there be a 4th subclass for elements whose end-state is cartilage; these are past the condensation stage  -- see [issue 382](https://github.com/obophenotype/uberon/issues/382)
-     * option 1 : we merge the concepts of cartilage element (sensu TAO-like terms) and cartilage condensation (sensu EMAPA/EHDAA2-like terms)
-     * option 2 : we model cartilage element and cartilage condensation as separate classes. Relationships TBD.
+ * Should we introduce additional subclasses to differentiate embryonic cartilage vs mature?  -- see [issue 382](https://github.com/obophenotype/uberon/issues/382)
  * Is develops_from appropriate? Depends how definition relations to cells
  * Should classes for ossification centers be materialized? If so, how does this relate to the above
  * Mixed endochondral/membrane bones
 
+### Tickets
+
+ * https://github.com/obophenotype/uberon/issues/382
