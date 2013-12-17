@@ -1,7 +1,5 @@
 # Representing individual endochondral elements
 
-
-
 Status: [intermediate draft](http://purl.org/spar/pso/intermediate-draft)
 
 Authors and contributors:
@@ -9,16 +7,35 @@ Authors and contributors:
  * Wasila Dahdul (author)
  * Melissa Haendel (author)
  * Chris Mungall (author)
+ * Alex Dececci (author)
 
-Date: 2012
+Date: 2013
 
 Document Type: ontology_design_pattern
 
 ## Abstract
-TODO
-Preamble:
 
-Early draft to demonstrate markdown embedded in ontology.
+### Endochondral elements
+
+Endochondral bones develop from cartilage templates, these cartilage elements are themselves derived from pre-cartilage mesenchymal condensations.
+
+In mature humans the majority of the skeleton is bone, but in other vertebrates the adult skeleton may contain varying amounts of cartilage.
+
+### Representation in other ontologies
+
+Ontologies such as the ZFA, TAO typically implement the following subclass hierarchy pattern:
+
+ * X element
+     * X bone element
+     * X cartilage element 
+
+With X bone developing from X cartilage
+
+The mammalian embryonic ontologies (EMAPA, EHDAA2) do not implement "element" grouping classes, and instead have the following lineage ([develops_from]) hierarchy :
+
+ * X pre-cartilage
+    * <-- X cartilage(nous) condensation
+       * <-- X
 
 ## Template
 
