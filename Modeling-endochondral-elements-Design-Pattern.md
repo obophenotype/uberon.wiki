@@ -1,4 +1,3 @@
-# Representing individual endochondral elements
 
 Status: [intermediate draft](http://purl.org/spar/pso/intermediate-draft)
 
@@ -8,6 +7,7 @@ Authors and contributors:
  * Melissa Haendel (author)
  * Chris Mungall (author)
  * Alex Dececci (author)
+ * Paula Mabee (author)
 
 Date: 2013
 
