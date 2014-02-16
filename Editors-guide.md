@@ -32,35 +32,17 @@ on, using a variety of scripts and tools. ordering of stanzas in the
 obo file is optimized for hand-edits.
 
 Releases need not be made after every edit. Eventually releases will
-be daily and automated via Jenkins.a
+be daily and automated via Jenkins.
 
 # Changes to workflow
 
 ## Repository
 
-The current split between github and sourceforge is annoying. Github
-is problematic:
+The source for uberon lives in github, in the https://github.com/obophenotype/ project. We make use of sourceforge svn for release files, as there is no quota on file size or repository size.
 
- * URLs to repository are https, causes problems for OWLAPI
- * Limited quota
- * Most ontologies are now in svn
-     - With git we can't use svn:externals to pull things from other repos?
-     - Others can't svn:external to us
-     - Greater mindshare for svn
+The split is potentially confusing, and in future we may prefer to move to a maven-like system for releases.
 
-We switched to releasing the files using sf svn because there is no
-quota, and we now release a lot of cuts of the ontology in OWL. We
-don't *have* to manage the releases in svn, but it's convenient..
 
-Moving everything to googlecode may be a good idea, need to check if
-larger quotas are possible (we need to manage large OWL files for
-releases).
-
-Note: currently googlecode sucks for web viewing of diffs of obo (let
-alone owl). SF is actually much better here.
-
-We could simply move everything to sf svn, but sf has less features
-and many don't work well.
 
 ## Release Process
 
