@@ -43,7 +43,7 @@ Where the binary predicate `autopod(p,t)` means that _p_ instantiates the class 
 
 This interpretation is only made for a subset of relations such as part_of - these relations are marked in the RO as having a [temporal interpretation](http://purl.obolibrary.org/obo/RO_0001900) of "at all times".
 
-The details are more complex for nested expressions, and will be documented separately. This gives a rough flavour of the approach
+The details are more complex for nested expressions, and will be documented separately. This gives a rough flavour of the approach.
 
 ## Temporal variability and has_part
 
@@ -87,6 +87,8 @@ forall t
 
 We consider this reasonable (of course, there may be developmental anomalies, and amputations, but we consider this out of scope as we are building a reference model. We do not count structures such as python spurs as counter-examples, as these would not fit our definition of limb).
 
+### Relationship to taxonomic variability
+
 Note that our axioms above could have been written as a single General Class Inclusion axiom (pedant note: not currently expressible in Manchester syntax, but we will do this anyway):
 
 ```
@@ -94,9 +96,54 @@ Class: limb and during some adult-stage
 SubClassOf: has_part some autopod
 ```
 
-It should be noted that the design pattern here is *identical* to [Evolutionary-variability-GCIs]
+It should be noted that the design pattern here is *identical* to [[Evolutionary-variability-GCIs]]. We are simply qualifying our statement over ontogenetic time rather than phylogenetic time.
+
+## Statements involving negation/complementation
+
+Note this intepretation works for other kinds of axioms. For example, [[Part-disjointness-Design-Pattern]] lays out how we create statements that forbid spatial overlap. Informally, the temporal interpretation of this is simply "at no time, do X and Y have parts in common".
+
+E.g.
+
+```
+(part_of some autopod) DisjointWith (part_of some zeugopod)
+```
+
+Is interpreted as:
+
+```
+forall t
+  not exists x, y, z :
+    autopod(x,t) & zeugopod(y,t) & part_of(z,x,t) & part_of(z,y,t)
+```
+
+which is equivalent to:
+
+```
+  not exists t, x, y, z :
+    autopod(x,t) & zeugopod(y,t) & part_of(z,x,t) & part_of(z,y,t)
+```
 
 
+## Other relations
 
+If a relation is tagged with the at-all-times interpretation then the same interpretation holds as above. Typically all spatial relations, e.g. adjacency have this interpretation. These relations are used to make statements that have an interpretation at a single instant.
+
+Relationships such as develops_from cover more than one instant in time, and are thus not expanded with an additional _t_ argument.
+
+Thus:
+
+```
+Class: limb
+SubClassOf: develops_from some limb-bud
+```
+
+Has the FOL interpretation:
+
+```
+forall t
+  forall x : 
+    limb(x) -> 
+      exists y : limbBud(y) & develops_from(x,y)
+```
 
 
