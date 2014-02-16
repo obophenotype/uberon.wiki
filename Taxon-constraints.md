@@ -17,20 +17,21 @@ Confusion over naming and homology can lead to errors when developing or using m
 
 ## Model
 
-We use two properties
+We use the following shortcut properties
 
  * [only_in_taxon](http://purl.obolibrary.org/obo/RO_0002160)
  * [never_in_taxon](http://purl.obolibrary.org/obo/RO_0002161)
- * present_in_taxon (present in at least one member of this taxon)
+ * [present_in_taxon](http://purl.obolibrary.org/obo/RO_0002175)
+ * [dubious_for_taxon](http://purl.obolibrary.org/obo/RO_0002174)
 
-These are expanded to [in_taxon](http://purl.obolibrary.org/obo/RO_0002162) axioms
+These are expanded to [in_taxon](http://purl.obolibrary.org/obo/RO_0002162) axioms, with the exception of the last one, which has no logical interpretation and is intended to mark areas where we suspect there should be a taxon constraint, with further discussion required
 
 ## Usage
 
 Often we can never be sure when a structure evolved, when it
 disappears, or when a structure that fits the same definition
-convergently evolves. Taxon constraints are not intended to convey
-precise sometimes controversial hypotheses - rather they convey
+convergently evolved. Taxon constraints are not intended to convey
+precise (sometimes controversial) hypotheses - rather they convey
 conservative, relatively uncontroversial 'common knowledge' that is
 useful for error checking and building taxon modules.
 
