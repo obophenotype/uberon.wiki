@@ -9,6 +9,8 @@ Means that *every* instance of an `autopod` (i.e. hand or foot) is part of a lim
 
 This OWL interpretation lacks a temporal component. How are we to interpret these axioms in a dynamic, developmental context?
 
+## Temporal Interpretation of parthood
+
 We desire to have an interpretation consistent with the original [Relations Ontology Paper](http://genomebiology.com/2005/6/5/R46), i.e. if an autopod exists at a particular time _t_, then there *must* exist a limb such that the autopod is part of this limb at _t_. Another way to state this is: at no time is there an autopod that is not part of a limb.
 
 Our means of providing this interpretation in a way consistent with OWL semantics is to assume every axiom _A_ is scoped within a _forall(t)..._ sentence.
@@ -27,4 +29,65 @@ forall p :
   autopod(p) -> 
     exists w : limb(w) & part_of(p,w)
 ```
+
+according to OWL semantics, we assume this is embedded further such that:
+
+```
+forall t
+  forall p : 
+    autopod(p,t) -> 
+      exists w : limb(w,t) & part_of(p,w,t)
+```
+
+Where the binary predicate `autopod(p,t)` means that _p_ instantiates the class *autopod* at time _t_.
+
+This interpretation is only made for a subset of relations such as part_of - these relations are marked in the RO as having a [temporal interpretation](http://purl.obolibrary.org/obo/RO_0001900) of "at all times".
+
+The details are more complex for nested expressions, and will be documented separately. This gives a rough flavour of the approach
+
+## has_part
+
+In general [has part](http://purl.obolibrary.org/obo/BFO_0000051)  relations will be less common in uberon. This is because a part is typically existentially dependent on a larger structure, but those larger structures can manage without certain parts. Additionally, composition of structures typically varies with increased phylogenetic distance and ontogenetic distance.
+
+This means you will not see the following axiom:
+
+```
+Class: limb
+SubClassOf: has_part some autopod
+```
+
+Even though all species that posses a limb (arguably, as a matter of definition) also posses autopods, the axiom does not hold true ontogenetically (for all times).
+
+This is because there exists a time _t_ where every limb does not possess an autopod (i.e. early in development). This is somewhat a matter of definitional boundaries - one _could_ define a limb to be a structure that comes into being simultaneous with an autopod, but this would be artificial, and in any case this is not what we have done with Uberon, which follows developmental ontologies such as EMAPA and EHDAA2 in making "limb" temporally inclusive.
+
+What is more justifiable in an axiom such as the following:
+
+```
+Class: adult-limb
+SubClassOf: has_part some autopod
+```
+
+where adult-limb is a non-temporally rigid class defined as:
+
+```
+Class: adult-limb
+EquivalentTo: limb and during some adult-stage
+```
+
+The parthood axiom has the following interpretation:
+
+```
+forall t
+  forall w : 
+    adultLimb(w,t) -> 
+      exists p : autopod(p,t) & has_part(w,p,t)
+```
+
+We consider this reasonable (of course, there may be developmental anomalies, and amputations, but we consider this out of scope as we are building a reference model. We do not count structures such as python spurs as counter-examples, as these would not fit our definition of limb).
+
+
+
+
+
+
 
