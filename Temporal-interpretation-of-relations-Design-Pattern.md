@@ -5,7 +5,7 @@ Class: autopod
 SubClassOf: part_of some limb
 ```
 
-Means that *every* instance of an `autopod` (i.e. hand or foot) is part of a limb.
+Means that *every* instance of an `autopod` (i.e. hand or foot) is part of a `limb`.
 
 This OWL interpretation lacks a temporal component. How are we to interpret these axioms in a dynamic, developmental context?
 
@@ -45,11 +45,11 @@ This interpretation is only made for a subset of relations such as part_of - the
 
 The details are more complex for nested expressions, and will be documented separately. This gives a rough flavour of the approach
 
-## has_part
+## Temporal variability and has_part
 
 In general [has part](http://purl.obolibrary.org/obo/BFO_0000051)  relations will be less common in uberon. This is because a part is typically existentially dependent on a larger structure, but those larger structures can manage without certain parts. Additionally, composition of structures typically varies with increased phylogenetic distance and ontogenetic distance.
 
-This means you will not see the following axiom:
+This means you will *not* see the following axiom:
 
 ```
 Class: limb
@@ -58,7 +58,9 @@ SubClassOf: has_part some autopod
 
 Even though all species that posses a limb (arguably, as a matter of definition) also posses autopods, the axiom does not hold true ontogenetically (for all times).
 
-This is because there exists a time _t_ where every limb does not possess an autopod (i.e. early in development). This is somewhat a matter of definitional boundaries - one _could_ define a limb to be a structure that comes into being simultaneous with an autopod, but this would be artificial, and in any case this is not what we have done with Uberon, which follows developmental ontologies such as EMAPA and EHDAA2 in making "limb" temporally inclusive.
+This is because there exists a time _t_ where every limb does not possess an autopod (i.e. early in development). Obligatory pedantry: This is somewhat a matter of definitional boundaries - one _could_ define a limb to be a structure that comes into being simultaneous with an autopod, but this would be artificial, and in any case this is not what we have done with Uberon, which follows developmental ontologies such as EMAPA and EHDAA2 in making "limb" temporally inclusive.
+
+### Temporally scoped axioms
 
 What is more justifiable in an axiom such as the following:
 
@@ -85,7 +87,14 @@ forall t
 
 We consider this reasonable (of course, there may be developmental anomalies, and amputations, but we consider this out of scope as we are building a reference model. We do not count structures such as python spurs as counter-examples, as these would not fit our definition of limb).
 
+Note that our axioms above could have been written as a single General Class Inclusion axiom (pedant note: not currently expressible in Manchester syntax, but we will do this anyway):
 
+```
+Class: limb and during some adult-stage
+SubClassOf: has_part some autopod
+```
+
+It should be noted that the design pattern here is *identical* to [Evolutionary-variability-GCIs]
 
 
 
