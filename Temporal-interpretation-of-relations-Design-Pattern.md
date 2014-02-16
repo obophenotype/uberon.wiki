@@ -129,21 +129,3 @@ which is equivalent to:
 If a relation is tagged with the at-all-times interpretation then the same interpretation holds as above. Typically all spatial relations, e.g. adjacency have this interpretation. These relations are used to make statements that have an interpretation at a single instant.
 
 Relationships such as develops_from cover more than one instant in time, and are thus not expanded with an additional _t_ argument.
-
-Thus:
-
-```
-Class: limb
-SubClassOf: develops_from some limb-bud
-```
-
-Has the FOL interpretation:
-
-```
-forall t
-  forall x : 
-    limb(x) -> 
-      exists y : limbBud(y) & develops_from(x,y)
-```
-
-
