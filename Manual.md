@@ -12,6 +12,7 @@
 
  * [Editors guide](Editors-guide)
  * [Continuous integration](Continuous-integration)
+ * [Editor tools guide](Editor tools guide)
 
 ## Design Patterns
 
