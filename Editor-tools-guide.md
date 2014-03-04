@@ -7,8 +7,8 @@ For editing we use a mixture of emacs (for editing the core module) and Protege 
 The original version of Uberon was developed using OBO-Edit, but we no longer use this for editing.
 
  * [Protege 4](http://protege.stanford.edu/)
-    * [Image depiction plugin](https://github.com/balhoff/image-depictions-view)
+    * [OBO Plugins](http://wiki.geneontology.org/index.php/Ontology_editor_plugins)
  * [obo-mode.el](https://sourceforge.net/p/geneontology/svn/HEAD/tree/go-dev/trunk/obo-mode.el)
- * OBO-Edit
+ * [OBO-Edit](http://oboedit.org)
 
 ## 
