@@ -14,15 +14,19 @@ The original version of Uberon was developed using OBO-Edit, but we no longer us
 
 ## Ontology Alignment and Text Processing
 
-Historically we have used blipkit for text processing
+Historically we have used blipkit prolog framework for text processing
 
- * [blipkit](http://blipkit.org)
+ * [blipkit](https://github.com/cmungall/blipkit)
     * Obol
     * metadata_nlp
 
 These are all controlled by the Makefile in the Uberon directory
 
  * Makefile
+
+We are moving away from this framework to use owljs
+
+ * https://github.com/cmungall/owljs
 
 
 
