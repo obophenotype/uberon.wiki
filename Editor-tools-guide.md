@@ -8,8 +8,10 @@ The original version of Uberon was developed using OBO-Edit, but we no longer us
 
  * [Protege 4](http://protege.stanford.edu/)
     * [OBO Plugins](http://wiki.geneontology.org/index.php/Ontology_editor_plugins)
+    * [ELK](http://code.google.com/p/elk-reasoner/)
  * Emacs
     * [obo-mode.el](https://sourceforge.net/p/geneontology/svn/HEAD/tree/go-dev/trunk/obo-mode.el)
+    * [macros](https://github.com/obophenotype/uberon/blob/master/util/ubermacros.el)
  * [OBO-Edit](http://oboedit.org)
 
 ## Ontology Alignment and Text Processing
