@@ -2,7 +2,7 @@ This page describes some of the tools used to edit generate parts of the ontolog
 
 ## Ontology Editing
 
-For editing we use a mixture of emacs (for editing the core module) and Protege (for editing the phenoscape-ext.owl extension).
+For editing we use a mixture of emacs (for editing the core module) and Protege (for editing the phenoscape-ext.owl extension, and for exploring and debugging).
 
 The original version of Uberon was developed using OBO-Edit, but we no longer use this for editing.
 
