@@ -32,7 +32,8 @@ Historically we have used blipkit prolog framework for text processing
 
 These are all controlled by the Makefile in the Uberon directory
 
- * Makefile
+ * [Makefile](https://github.com/obophenotype/uberon/blob/master/Makefile)
+
 
 We are moving away from this framework to use owljs
 
