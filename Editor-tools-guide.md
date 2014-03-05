@@ -34,10 +34,12 @@ These are all controlled by the Makefile in the Uberon directory
 
  * [Makefile](https://github.com/obophenotype/uberon/blob/master/Makefile)
 
+Many of these tools are highly adapted to the task at hand, and may not translate well to other ontology alignment tasks. Others are welcome to use these, but caveat emptor.
 
-We are moving away from this framework to use owljs
+We are moving away from this framework to use owljs, and in particular the owljs implementation of Obol
 
  * https://github.com/cmungall/owljs
+    * [Obol.js](http://htmlpreview.github.io/?https://raw.github.com/cmungall/owljs/master/docs/files/obol-js.html)
 
 
 
