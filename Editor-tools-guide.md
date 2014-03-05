@@ -8,7 +8,23 @@ The original version of Uberon was developed using OBO-Edit, but we no longer us
 
  * [Protege 4](http://protege.stanford.edu/)
     * [OBO Plugins](http://wiki.geneontology.org/index.php/Ontology_editor_plugins)
- * [obo-mode.el](https://sourceforge.net/p/geneontology/svn/HEAD/tree/go-dev/trunk/obo-mode.el)
+ * Emacs
+    * [obo-mode.el](https://sourceforge.net/p/geneontology/svn/HEAD/tree/go-dev/trunk/obo-mode.el)
  * [OBO-Edit](http://oboedit.org)
 
-## 
+## Ontology Alignment and Text Processing
+
+Historically we have used blipkit for text processing
+
+ * [blipkit](http://blipkit.org)
+    * Obol
+    * metadata_nlp
+
+These are all controlled by the Makefile in the Uberon directory
+
+ * Makefile
+
+
+
+
+
