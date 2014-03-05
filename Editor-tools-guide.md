@@ -8,7 +8,7 @@ The original version of Uberon was developed using OBO-Edit, but we no longer us
 
  * [Protege 4](http://protege.stanford.edu/)
     * [OBO Plugins](http://wiki.geneontology.org/index.php/Ontology_editor_plugins)
-    * [ELK](http://code.google.com/p/elk-reasoner/)
+    * [ELK plugin](http://code.google.com/p/elk-reasoner/)
  * Emacs
     * [obo-mode.el](https://sourceforge.net/p/geneontology/svn/HEAD/tree/go-dev/trunk/obo-mode.el)
     * [macros](https://github.com/obophenotype/uberon/blob/master/util/ubermacros.el)
@@ -29,6 +29,13 @@ These are all controlled by the Makefile in the Uberon directory
 We are moving away from this framework to use owljs
 
  * https://github.com/cmungall/owljs
+
+== Ontology Build Pipeline ==
+
+For the production build pipeline we use owltools and a Jenkins Continuous Integration (CI) environment. OWLTools comes bundled with the magnificent Elk.
+
+ * [owltools](http://owltools.googlecode.code)
+ * [ELK plugin](http://code.google.com/p/elk-reasoner/)
 
 
 
