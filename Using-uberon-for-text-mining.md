@@ -1,18 +1,28 @@
 # Synonyms in uberon
 
-
-
 Authors and contributors:
 
  * Chris Mungall (author)
 
-Date: 2012
+Date: 2014
 
 Document Type: ontology_usage_article
 
 ## Abstract
-This article describes how to use uberon synonymy metadata for text mining
 
+This article describes how to use uberon synonymy metadata for text mining. It may also serve as a guide of how synonyms are used in some OBO library ontologies.
+
+## Background: OBO synonym model
+
+Uberon largely follows (and extends) the synonym model derived from OBO format. Here a synonym assignment can be seen as a tuple consisting of:
+
+ * The subject (e.g. the OWL Class)
+ * The synonym literal (a string)
+ * A mandatory SCOPE assignment: EXACT, BROAD, NARROW, BROAD
+ * An optional synonym type assignment. Example: ABBREVIATION, LATIN, PLURAL, ...
+ * Zero or more pieces of provenance (e.g. a PMID or a class ID from another ontology or an ORCID)
+
+Sometimes the provenance field is overloaded with additional semantics, see below.
 
 ## Synonym scopes
 
@@ -35,8 +45,10 @@ annotation properties are used:
 ## Label uniqueness
 
 The uberon build pipeline ensures that no two classes share the same
-string as either a label or exact synonym. This helps detect common
+string as *either* a label *or* exact synonym. This helps detect common
 categories of errors.
+
+(note that when the composite ontologies are built species-specific classes are labeled; e.g. ZFA heart becomes "Zebrafish heart")
 
 ## Languages
 
@@ -44,6 +56,8 @@ Languages are indicated by a lang tag, e.g. '@fr'. Note that this is
 not yet currently translated in the owl correctly.
 
 The exception is latin, for which a LATIN synonym type is used
+
+Foreign language tags will most likely be maintained OUTSIDE the core ontology - most of these will be auto-derived from 3rd party sources (NeuroNames, dbpedia is v comprehensive). Contact us if you would like to use these.
 
 ## Synonym types
 
@@ -56,6 +70,9 @@ may be useful for text mining. See the ontology for a full list.
  * DEPRECATED - a historic synonym that may be used in older texts but discouraged in modern usage
  * SENSU - a term typically used within a certain taxonomic scope
  * ...
+
+These can be seen in Protege:
+![image](https://raw.githubusercontent.com/obophenotype/uberon/master/docs/syn-types.png)
 
 ## Synonym provenance
 
