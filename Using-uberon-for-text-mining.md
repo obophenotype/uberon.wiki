@@ -142,3 +142,8 @@ AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynony
 
 ```
 
+## URIs of synonym types
+
+For historic reasons, many synonym types (e.g. ABBREVIATION) are annoyingly IN ALL CAPs and have URIs that are ontology-specific than are shared (using a hash tag).
+
+*this may change*, we would like to move towards a standard vocabulary for synonym types
