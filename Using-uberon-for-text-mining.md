@@ -150,6 +150,11 @@ AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynony
 
 ```
 
+In P4:
+
+![image](https://raw.githubusercontent.com/obophenotype/uberon/master/docs/moe-p4.png)
+
+
 ## URIs of synonym types
 
 For historic reasons, many synonym types (e.g. ABBREVIATION) are annoyingly IN ALL CAPs and have URIs that are ontology-specific than are shared (using a hash tag).
