@@ -21,6 +21,7 @@ Uberon largely follows (and extends) the synonym model derived from OBO format. 
  * A mandatory SCOPE assignment: EXACT, BROAD, NARROW, BROAD
  * An optional synonym TYPE assignment. Example: ABBREVIATION, LATIN, PLURAL, ...
  * Zero or more pieces of provenance (e.g. a PMID or a class ID from another ontology or an ORCID)
+ * language tag
 
 This document assumes the use of the above terminology (in particular the distinction between fixed scopes and extensible types).
 
