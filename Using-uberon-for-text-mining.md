@@ -71,8 +71,16 @@ may be useful for text mining. See the ontology for a full list.
  * SENSU - a term typically used within a certain taxonomic scope
  * ...
 
-These can be seen in Protege:
+The synonym hierarchy can be seen in Protege
+
 ![image](https://raw.githubusercontent.com/obophenotype/uberon/master/docs/syn-types.png)
+
+Some tips:
+
+ * plurals are generally instantiated for non-standard pluralizations. We do not materialize synonyms like "hands" for "hand", unless the synonyms are inherited from another ontology
+ * we follow standard OBO practice and use singular forms. For example, "meninx" for an individual meningeal layer. "meninges" is a valid plural synonym, but it is also a valid primary label for the distinct class that represents the meningeal cluster
+ * The "abbreviation" type is typically used for any *initialism*. Some prefer the term "acronym", but "acronym" is sometimes reserved for initialisms that are words
+ * It is natural for non-exact synonym strings to be shared between classes, as language is labile. In cases where this kind of ambiguity is know to cause confusion, we annotate the synonym with INCONSISTENT. This flag may be useful in systems that perform text processing - e.g. matches based on these may be subject to additional validation
 
 ## Synonym provenance
 
