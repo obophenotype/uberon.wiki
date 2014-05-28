@@ -74,7 +74,14 @@ This is provided as an authoring convenience. These relationships
 should be removed from obo-basic versions of the ontology, as they can
 possibly confuse some obo tools.
 
+## Existing taxon GCIs in Uberon
 
+Currently these axioms of this form in Uberon come from two sources:
+
+ 1. Manually curated, often tagged with evidence from journal articles, textbooks and reviews
+ 2. Automatically generated, using axioms from species-specific ontologies
+
+The former is available in standard editions of the ontology (with the exception of the 'basic' edition). The latter is only present in the 'composite' editions, such as 'composize-metazoan'. Here when we merge classes from a species-specific ontology (say ZFA, which is zebrafish specific) it isn't safe to merge in all of their relations, as they may not hold more generically. A classic case is the relationships to stages indicating when each structure arises (and possibly when it disappears) - these are highly specific. In these scenarios, safe taxon GCIs are added to the merge ontology.
 
 ## See Also:
  * [http://genomebiology.com/2012/13/1/R5](http://genomebiology.com/2012/13/1/R5)
