@@ -83,7 +83,7 @@ Currently these axioms of this form in Uberon come from two sources:
 
 The former is available in standard editions of the ontology (with the exception of the 'basic' edition). The latter is only present in the 'composite' editions, such as 'composize-metazoan'. Here when we merge classes from a species-specific ontology (say ZFA, which is zebrafish specific) it isn't safe to merge in all of their relations, as they may not hold more generically. A classic case is the relationships to stages indicating when each structure arises (and possibly when it disappears) - these are highly specific. In these scenarios, safe taxon GCIs are added to the merge ontology.
 
-For more details, see: [Multi-species-composite-ontologies]
+For more details, see: [Multi-species-composite-ontologies](Multi-species-composite-ontologies)
 
 ## See Also:
  * [http://genomebiology.com/2012/13/1/R5](http://genomebiology.com/2012/13/1/R5)
