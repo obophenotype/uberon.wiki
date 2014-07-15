@@ -55,13 +55,18 @@ Note that we do not need to taxonomically scope the target class.
 ## Examplar Class
 
 See [thymus primordium](http://purl.obolibrary.org/obo/UBERON_0005562)
-as an example (note: GCIs may not be visible in OntoBee).
+as an example (note: GCIs may not be visible in OntoBee). For best results view in Protege:
+
+![Protege screenshot of thymus primordium](http://uberon.github.io/images/p4/thymus-primordium-screenshot.png)
+
+(the GCI viewer in Protege 4 is not great, you have to look at the about tab. This is improved in Protege 5)
 
 This contains all the taxon-specific developmental relationships from
 table 13.1 of Kardong
 
-![Protege screenshot of thymus primordium](http://uberon.github.io/images/p4/thymus-primordium-screenshot.png)
 ## OBO-Format implementation
+
+
 
 OBO format has a very limited form of GCI support, but this is
 sufficient for taxon GCIs. In obo-format we would write:
