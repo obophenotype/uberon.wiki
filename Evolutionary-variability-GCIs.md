@@ -60,6 +60,7 @@ as an example (note: GCIs may not be visible in OntoBee).
 This contains all the taxon-specific developmental relationships from
 table 13.1 of Kardong
 
+![Protege screenshot of thymus primordium](http://uberon.github.io/images/p4/thymus-primordium-screenshot.png)
 ## OBO-Format implementation
 
 OBO format has a very limited form of GCI support, but this is
