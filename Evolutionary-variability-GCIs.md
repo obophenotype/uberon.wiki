@@ -55,11 +55,11 @@ Note that we do not need to taxonomically scope the target class.
 ## Examplar Class
 
 See [thymus primordium](http://purl.obolibrary.org/obo/UBERON_0005562)
-as an example (note: GCIs may not be visible in OntoBee). For best results view in Protege:
+as an example (note: GCIs may not be visible in OntoBee). For best results view in Protege *version 5*:
 
-![Protege screenshot of thymus primordium](http://uberon.github.io/images/p4/thymus-primordium-screenshot.png)
+![Protege screenshot of thymus primordium](http://uberon.github.io/images/protege/thymus-primordium-screenshot-p5.png)
 
-(the GCI viewer in Protege 4 is not great, you have to look at the about tab. This is improved in Protege 5)
+(the GCI viewer in Protege 4 is not great, you have to look at the 'about' tab)
 
 This contains all the taxon-specific developmental relationships from
 table 13.1 of Kardong
