@@ -57,7 +57,7 @@ Note that we do not need to taxonomically scope the target class.
 See [thymus primordium](http://purl.obolibrary.org/obo/UBERON_0005562)
 as an example (note: GCIs may not be visible in OntoBee). For best results view in Protege *version 5*:
 
-![Protege screenshot of thymus primordium](http://uberon.github.io/images/protege/thymus-primordium-screenshot-p5,png)
+![Protege screenshot of thymus primordium](http://uberon.github.io/images/protege/thymus-primordium-screenshot-p5.png)
 
 (the GCI viewer in Protege 4 is not great, you have to look at the 'about' tab)
 
