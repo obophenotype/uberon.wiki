@@ -17,7 +17,7 @@ There are different ways of integrating a multi-species ontology with species-sp
 
 
 Please read
-[reference_0000026](http://purl.obolibrary.org/obo/uberon/references/reference_0000026)
+[inter-anatomy-ontology-bridge-ontologies](inter-anatomy-ontology-bridge-ontologies)
 before this one.
 
 ## Problem
