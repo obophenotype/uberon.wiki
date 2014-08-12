@@ -17,7 +17,7 @@ There are different ways of integrating a multi-species ontology with species-sp
 
 
 
-Please read [Multi-species-importer-ontologies] before this one.
+Please read [Multi-species-importer-ontologies](Multi-species-importer-ontologies) before this document.
 
 ## Problem
 
