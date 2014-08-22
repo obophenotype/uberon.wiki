@@ -94,6 +94,12 @@ Bona-fide equivalence axioms are the strongest, and are only made when
 the external AO is deemed to make the same taxonomic generalizations
 as Uberon.
 
+### OBO unique labels
+
+Because ssAOs and Uberon often share labels, the bridge ontologies include a unique label axiom for every ssAO. This uses http://purl.obolibrary.org/obo/IAO_0000589
+
+If you are using Protege, configure it so that it uses this to render
+
 ## Alternate strategy: assuming complete equivalence
 
 Sometimes it may be beneficial to assume true equivalence between
