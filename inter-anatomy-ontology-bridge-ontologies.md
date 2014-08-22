@@ -98,7 +98,7 @@ as Uberon.
 
 Because ssAOs and Uberon often share labels, the bridge ontologies include a unique label axiom for every ssAO. This uses http://purl.obolibrary.org/obo/IAO_0000589
 
-If you are using Protege, configure it so that it uses this to render
+If you are using Protege, configure it so that it uses this to render. See [this issue](https://code.google.com/p/phenotype-ontologies/issues/detail?id=54) for more information.
 
 ## Alternate strategy: assuming complete equivalence
 
