@@ -21,6 +21,15 @@ This pattern should be familiar from [evolutionary variable GCIs](Evolutionary-v
 
 Hidden GCIs are powerful, but must be used carefully. They provide a means to auto-classify on partonomy (something that is difficult with true GCIs)
 
-## Examples
+## Organ component layer GCIs
+
+Subdivisions and layers of the digestive tract follow a similar pattern.
+
+E.g.
+
+    'gall bladder lamina propria' = 'lamina propria' and part_of some 'gall bladder'
+    'gall bladder lamina propria' SubClassOf part_of some 'gall bladder mucosa'
+
+## Skeletal Hidden GCIs
 
  * [Skeleton-partonomy-Design-Pattern](Skeleton-partonomy-Design-Pattern)
