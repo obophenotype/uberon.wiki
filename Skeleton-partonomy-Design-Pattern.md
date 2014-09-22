@@ -37,7 +37,7 @@ skeletal subdivision. For example:
 With the above axioms, `manual phalanx` will be classified as forelimb
 bone, which is asserted to be part of the forelimb skeleton.
 
-The combination of 3+4 above is an example of a *hidden GCI*. We
+The combination of 3+4 above is an example of a HiddenGCI. We
 create these for every skeletal subdivsion, such that we have:
 
  * X bone EquivalentTo `bone` and part_of some X
