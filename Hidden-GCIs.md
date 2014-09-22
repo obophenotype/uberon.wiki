@@ -1,4 +1,4 @@
-Hidden GCIs are a common design pattern in Uberon.
+Hidden General Concept Inclusion (GCI) axioms are a common design pattern in Uberon.
 
 ## What are hidden GCIs?
 
@@ -10,6 +10,16 @@ An Uberon example"
 
     'pedal digit bone' = bone and part_of some 'pedal digit'
     'pedal digit bone' SubClassOf part_of some 'pedal digit skeleton'
+
+This can also be read as a rule "if X is a bone, and X is part of a digit, then X is part of the pedal digit skeleton". The equivalent "true" (non-hidden) GCI is written:
+
+    bone and part_of some 'pedal digit' SubClassOf part_of some 'pedal digit skeleton'
+
+This pattern should be familiar from [evolutionary variable GCIs](Evolutionary-variability-GCIs)
+
+## Why use hidden GCIs
+
+Hidden GCIs are powerful, but must be used carefully. They provide a means to auto-classify on partonomy (something that is difficult with true GCIs)
 
 ## Examples
 
