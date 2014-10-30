@@ -64,6 +64,8 @@ The ontology [uberon-bridge-to-aba.owl](http://purl.obolibrary.org/obo/uberon/br
 
 The composite ontology for ABA can be made available on request. For information on composite ontologies, see [Multi-species-composite-ontologies](Multi-species-composite-ontologies)
 
+Note that composite-aba may be merged into composite-metazoan in the future
+
 ## Integration with other Allen ontologies
 
 Currently the ABA is the only version available in OWL, so it was the highest priority.
