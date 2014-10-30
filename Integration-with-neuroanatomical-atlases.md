@@ -1,5 +1,29 @@
 This page describes ongoing work to integrate Uberon with neuroanatomical sources of data
 
+## An ontology is not an atlas
+
+### Classes vs instances
+
+Atlases are typically representations of a single individual brain (perhaps a hypothetical brain), and thus form partonomies.
+
+An anatomical ontology uses classes, and thus the representation consists of (at least) SubClassOf and part_of.
+
+For example, the classes 'rhombomere', 'neural nucleus' or 'white matter tract' may be instantiated in different locations of the brain.
+
+In practice this is less of an issue that with other areas of anatomy, as we generally see less serial homology in the adult vertebrate brain (with the exception of metameric/left-right homology).
+
+### Multi-species vs single-species
+
+Atlases represent a single individual in a single species. Uberon is a multi-species ontology. Thus the class 'forebrain' is applicable across vertebrates, the class 'hippocampus' across mammals, and the class 'nervous system' across most of the Eumetazoa.
+
+All axioms are assumed to be true for the class they are applicable for. If taxon-specific exceptions are to be encoded, we use the [Evolutionary-variability-GCIs](Evolutionary-variability-GCIs) pattern
+
+### Multiple partonomic axes
+
+Atlases typically reflect a single partonomic division. There is no such restriction in an ontology, and we can divide my multiple criteria
+
+E.g. for the hippocampus, there is nothing to prevent cross-cutting divisions into fields (CA1-4) and layers (pyramidal layer, etc)
+
 ## Allen Adult Mouse Neuroanatomy
 
 The following is taken from the [Uberon paper](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3334586/), and is still current:
