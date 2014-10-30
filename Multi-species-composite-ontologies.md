@@ -77,6 +77,6 @@ A composite ontology can be used in conjunctions with ontology bridging axioms
 
 ## See Also:
  * [http://www.obofoundry.org/wiki/index.php/UBERON:Merging](http://www.obofoundry.org/wiki/index.php/UBERON:Merging)
- * [http://purl.obolibrary.org/obo/uberon/references/reference_0000027](http://purl.obolibrary.org/obo/uberon/references/reference_0000027)
+ * [Multi-species-importer-ontologies](Multi-species-importer-ontologies)
 
 
