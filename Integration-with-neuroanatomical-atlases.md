@@ -66,7 +66,9 @@ The composite ontology for ABA can be made available on request. For information
 
 ## Integration with other Allen ontologies
 
-Currently the ABA is the only version available in OWL, so it was the highest priority
+Currently the ABA is the only version available in OWL, so it was the highest priority.
+
+Please contact us if you are interested in bridging to the other Allen atlases. Note that this may be done better via Neurolex (see below)
 
 ## Integration with Neurolex
 
