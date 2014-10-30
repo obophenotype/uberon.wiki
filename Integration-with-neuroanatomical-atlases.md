@@ -32,6 +32,14 @@ where UBERON:0002421 has the label 'hippocampal formation' and UBERON:0001959 ha
 These axioms were used to detect problems in Uberon, some of which could be traced back to source ontologies -- see, for example, [This item](https://sourceforge.net/tracker/?func=detail&aid = 3291162&group_id=76834&atid=1205376)
 </i>
 
+### Bridge and composite ontologies
+
+The ontology [uberon-bridge-to-aba.owl](http://purl.obolibrary.org/obo/uberon/bridge/uberon-bridge-to-aba.owl) contains bridging axioms between Uberon and ABA. It follows the standard pattern of all [inter-anatomy-ontology-bridge-ontologies](inter-anatomy-ontology-bridge-ontologies). Because ABA is mouse-specific, the axioms are of the form
+
+     ABA:Forebrain EquivalentTo UBERON:forebrain and part_of some NCBITaxon:10090
+
+The composite ontology for ABA can be made available on request. For information on composite ontologies, see [Multi-species-composite-ontologies](Multi-species-composite-ontologies)
+
 ## Integration with other Allen ontologies
 
 Currently the ABA is the only version available in OWL, so it was the highest priority
