@@ -1,5 +1,7 @@
 This page describes ongoing work to integrate Uberon with neuroanatomical sources of data
 
+# Background
+
 ## An ontology is not an atlas
 
 ### Classes vs instances
@@ -23,6 +25,8 @@ All axioms are assumed to be true for the class they are applicable for. If taxo
 Atlases typically reflect a single partonomic division. There is no such restriction in an ontology, and we can divide my multiple criteria
 
 E.g. for the hippocampus, there is nothing to prevent cross-cutting divisions into fields (CA1-4) and layers (pyramidal layer, etc)
+
+# Results
 
 ## Allen Adult Mouse Neuroanatomy
 
@@ -68,9 +72,7 @@ Note that composite-aba may be merged into composite-metazoan in the future
 
 ## Integration with other Allen ontologies
 
-Currently the ABA is the only version available in OWL, so it was the highest priority.
-
-Please contact us if you are interested in bridging to the other Allen atlases. Note that this may be done better via Neurolex (see below)
+Work is ongoing on the other ontologies - see [#609](https://github.com/obophenotype/uberon/issues/609)
 
 ## Integration with Neurolex
 
