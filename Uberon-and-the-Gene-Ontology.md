@@ -1,12 +1,22 @@
 Uberon is closely integrated with the Gene Ontology (GO), as well as other ontologies. Uberon handles gross anatomy (above the level of the cell), whereas GO deals with both biological processes and cellular components (anatomy at the subcellular level).
 
-## Axioms from GO that reference Uberon
+### Axioms from GO that reference Uberon
 
  * Download [go-plus](http://purl.obolibrary.org/obo/go/extensions/go-plus.owl) from http://geneontology.org/page/download-ontology
 
-## Axioms from Uberon that reference GO
+### Axioms from Uberon that reference GO
 
-## Axioms that connect GO and Uberon via some intermediate
+ * Use uberon/ext.owl
+
+### Axioms that connect GO and Uberon via some intermediate
+
+ * Uberon <-> CL <-> GO Cell Component
+    * this should all be present in uberon/ext
+
+### Other
+
+ * Uberon <-> Phenotype <-> GO
+ * GO <-> Uberon <-> species-specific anatomy ontology
 
 ## History
 
