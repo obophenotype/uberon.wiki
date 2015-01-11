@@ -2,31 +2,23 @@ This page describes ongoing work to integrate Uberon with neuroanatomical source
 
 # Background
 
-## An ontology is not an atlas
+## Distinctions between ontologies and atlases
 
-### Classes vs instances
+A [neuroanatomical atlas](https://en.wikipedia.org/wiki/Brain_atlas) is a map of brain regions or landmarks in 3D coordinates, typically obtained from a series of sections along an anatomical plane. An atlas can be used to derive a [partonomy](partonomy), a symbolic representation of the mereological relationships between landmarks. For example, the partonomy may record that the `CA1 field` is a part of `Ammon's horn`, because the set of voxels of the former is a subset of the set of voxels of the latter.
 
-Atlases are typically representations of a single individual brain (perhaps a hypothetical brain), and thus form partonomies.
+Most atlas partonomies are Jointly Exhaustive and Pairwise Distinct (JEPD). i.e. all parts are accounted for, and siblings do not overlap. In contrast, ontologies are capable of representing multiple ways of carving the brain. For example, `pyramidal layer of CA1` can be a (layer) part of both the `CA1 field` as well as a (subdivision) part of the whole `hippocampus pyramidal layer`.
 
-An anatomical ontology uses classes, and thus the representation consists of (at least) SubClassOf and part_of.
+An atlas is typically derived from an individual brain at a snapshot in time. In formal ontology terms, these can be conceived of as being in the ABox (individuals, not classes). However, some atlases may be abstractions over multiple individuals.
 
-For example, the classes 'rhombomere', 'neural nucleus' or 'white matter tract' may be instantiated in different locations of the brain.
-
-In practice this is less of an issue that with other areas of anatomy, as we generally see less serial homology in the adult vertebrate brain (with the exception of metameric/left-right homology).
-
-### Multi-species vs single-species
+An ontology is an abstraction over multiple individuals, providing generalizations that hold for all those individuals. An anatomical ontology represents classes of landmark. These classes are arranged in a generalization (subclass, subsumption hierarchy). The level of generalization varies depending on the ontology. Some ontologies are generalizations only for a particular species at a particular development stage (e.g. adult human). Uberon is a maximally general ontology, with all animals at all stages being in scope.
 
 Atlases represent a single individual in a single species. Uberon is a multi-species ontology. Thus the class 'forebrain' is applicable across vertebrates, the class 'hippocampus' across mammals, and the class 'nervous system' across most of the Eumetazoa.
 
 All axioms are assumed to be true for the class they are applicable for. If taxon-specific exceptions are to be encoded, we use the [Evolutionary-variability-GCIs](Evolutionary-variability-GCIs) pattern
 
-### Multiple partonomic axes
+An atlas typically provides a single location for any named landmark. Classes in an ontology can be instantiated multiple places in any given brain. For example, in Uberon there are different subclasses of `rhombomere`, `neural nucleus` and `white matter tract`.
 
-Atlases typically reflect a single partonomic division. There is no such restriction in an ontology, and we can divide my multiple criteria
-
-E.g. for the hippocampus, there is nothing to prevent cross-cutting divisions into fields (CA1-4) and layers (pyramidal layer, etc)
-
-# Results
+# Alignment with atlases in Uberon
 
 ## Allen Adult Mouse Neuroanatomy
 
@@ -60,11 +52,13 @@ where UBERON:0002421 has the label 'hippocampal formation' and UBERON:0001959 ha
 These axioms were used to detect problems in Uberon, some of which could be traced back to source ontologies -- see, for example, [This item](https://sourceforge.net/tracker/?func=detail&aid = 3291162&group_id=76834&atid=1205376)
 </i>
 
+Since the paper was written, we have changed the prefix from 'ABA' to 'MBA' and use the official numeric identifiers rather than acronyms. We have also expanded to cover other Allen atlases
+
 ### Bridge and composite ontologies
 
-The ontology [uberon-bridge-to-aba.owl](http://purl.obolibrary.org/obo/uberon/bridge/uberon-bridge-to-aba.owl) contains bridging axioms between Uberon and ABA. It follows the standard pattern of all [inter-anatomy-ontology-bridge-ontologies](inter-anatomy-ontology-bridge-ontologies). Because ABA is mouse-specific, the axioms are of the form
+The ontology [uberon-bridge-to-mba.owl](http://purl.obolibrary.org/obo/uberon/bridge/uberon-bridge-to-mba.owl) contains bridging axioms between Uberon and the Allen Mouse Brain Atlas (MBA). It follows the standard pattern of all [inter-anatomy-ontology-bridge-ontologies](inter-anatomy-ontology-bridge-ontologies). Because MBA is mouse-specific, the axioms are of the form
 
-     ABA:Forebrain EquivalentTo UBERON:forebrain and part_of some NCBITaxon:10090
+     MBA:Forebrain EquivalentTo UBERON:forebrain and part_of some NCBITaxon:10090
 
 The composite ontology for ABA can be made available on request. For information on composite ontologies, see [Multi-species-composite-ontologies](Multi-species-composite-ontologies)
 
