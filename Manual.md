@@ -8,7 +8,7 @@
  * [Class depictions](Class-depictions)
  * [Connecting processes to anatomy](Connecting-processes-to-anatomy)
 
-## Editor Documentation
+## Editor Docs
 
  * [Editors guide](Editors-guide)
  * [Continuous integration](Continuous-integration)
