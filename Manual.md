@@ -1,5 +1,6 @@
 ## User Docs
 
+ * [Developer Guide](Developer Guide) for software developers
  * [Using uberon for text mining](Using-uberon-for-text-mining)
  * [Taxon constraints](Taxon-constraints)
  * [inter anatomy ontology bridge ontologies](inter-anatomy-ontology-bridge-ontologies)
