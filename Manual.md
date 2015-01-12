@@ -37,7 +37,7 @@
 
 ## Anatomical structures
 
-Detailed documentation of how specific structures, regions and systems are modeled in Uberon
+Detailed documentation of how specific structures, regions and systems are modeled in Uberon. Note that most classes are self-documented; these pages provide room for more in-depth coverage of complex issues.
 
  * [The axial skeleton](The-axial-skeleton)
  * [The digestive tract](The-digestive-tract)
