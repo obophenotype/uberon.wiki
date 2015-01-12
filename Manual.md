@@ -6,13 +6,13 @@
  * [inter anatomy ontology bridge ontologies](inter-anatomy-ontology-bridge-ontologies)
  * [Multi species composite ontologies](Multi-species-composite-ontologies)
  * [Multi species importer ontologies](Multi-species-importer-ontologies)
- * [Class depictions](Class-depictions)
+ * [Class depictions](Class-depictions) images of anatomical structures
  * [Connecting processes to anatomy](Connecting-processes-to-anatomy)
 
 ## Editor Docs
 
- * [Editors guide](Editors-guide)
- * [Continuous integration](Continuous-integration)
+ * [Editors guide](Editors-guide) for Uberon developers and contributors
+ * [Continuous integration](Continuous-integration) how Uberon uses CI
  * [Editor tools guide](Editor tools guide)
 
 ## Design Patterns
