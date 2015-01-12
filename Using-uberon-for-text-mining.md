@@ -161,3 +161,7 @@ In P4:
 For historic reasons, many synonym types (e.g. ABBREVIATION) are annoyingly IN ALL CAPs and have URIs that are ontology-specific than are shared (using a hash tag).
 
 *this may change*, we would like to move towards a standard vocabulary for synonym types
+
+## See also
+
+ * (http://www.biomedcentral.com/1471-2105/10/125)[http://www.biomedcentral.com/1471-2105/10/125]
