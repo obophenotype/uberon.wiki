@@ -35,7 +35,9 @@
  * [Evolutionary variability GCIs](Evolutionary-variability-GCIs)
  * [Conflation vs discrimination Design Pattern](Conflation-vs-discrimination-Design-Pattern)
 
-## About the representation of specific anatomical structures
+## Anatomical structures
+
+Detailed documentation of how specific structures, regions and systems are modeled in Uberon
 
  * [The axial skeleton](The-axial-skeleton)
  * [The digestive tract](The-digestive-tract)
