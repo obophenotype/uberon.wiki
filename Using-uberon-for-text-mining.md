@@ -34,8 +34,8 @@ Uberon uses the standard 4 OBO synonym scopes:
  * NARROW
  * RELATED
 
-The standard obo2owl mapping is used here consult the (obo
-spec)[http://oboformat.org] for details; currently the following
+The standard obo2owl mapping is used here consult the [obo
+spec](http://oboformat.org) for details; currently the following
 annotation properties are used:
 
  * hasExactSynonym
