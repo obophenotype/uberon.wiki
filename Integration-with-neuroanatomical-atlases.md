@@ -60,9 +60,21 @@ The ontology [uberon-bridge-to-mba.owl](http://purl.obolibrary.org/obo/uberon/br
 
      MBA:Forebrain EquivalentTo UBERON:forebrain and part_of some NCBITaxon:10090
 
-The composite ontology for ABA can be made available on request. For information on composite ontologies, see [Multi-species-composite-ontologies](Multi-species-composite-ontologies)
+This means MBA can be imported alongside Uberon, along with the bridge axioms. This will result in a lattice-like structure, e.g.
 
-Note that composite-aba may be merged into composite-metazoan in the future
+             Ubr:brain    ...
+           /          \   /
+          /            \ /
+    Ubr:forebrain   MBA:Brain
+          \            /
+           \          /
+            MBA:forebrain
+
+This can be compacted into a *composite* ontology that merges duplicative structures, leaving specific structures as leaf nodes or leafy branches.
+
+The composite ontology for MBA can be made available on request. For information on composite ontologies, see [Multi-species-composite-ontologies](Multi-species-composite-ontologies)
+
+Note that the composite brain ontologies may be merged into composite-metazoan in the future
 
 ## Integration with other Allen ontologies
 
