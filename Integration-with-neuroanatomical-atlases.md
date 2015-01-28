@@ -72,6 +72,12 @@ This means MBA can be imported alongside Uberon, along with the bridge axioms. T
 
 This can be compacted into a *composite* ontology that merges duplicative structures, leaving specific structures as leaf nodes or leafy branches.
 
+For example, include the Allen primate brain atlas:
+
+ * UBERON:0002301  ! layer of neocortex
+    * (i) UBERON:0005394 ! cortical layer V
+       * (p) PBA:10022 ! layer V of caudal orbitofrontal cortex (primate brain)
+
 The composite ontology for MBA can be made available on request. For information on composite ontologies, see [Multi-species-composite-ontologies](Multi-species-composite-ontologies)
 
 Note that the composite brain ontologies may be merged into composite-metazoan in the future
