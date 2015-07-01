@@ -40,12 +40,12 @@ for bilaterally paired structures:
 
 For example:
 
- * `left lung` EquivalentTo lung and in_left_side_of some `pair of lungs`
+ * `left putamen` EquivalentTo putamen and in_left_side_of some `brain`
 
 However, these will not always be appropriate. For example, it may
 make sense to define certain paired veins by the structure they
 connect to. E.g. `left testicular vein` EquivalentTo 'testicular vein'
-and connected_to some `left testicle`.
+and *connected_to* some `left testicle`.
 
 For many paired structures in Bilateria, the class `multi-cellular
 organism` can be used
@@ -95,7 +95,7 @@ create 4 distinct classes:
  * pair of Xs
 
 It is important not to conflate these. A pair of Xs is *not* the same
-thing as an X. The axiom pattern is:
+thing as an X. Example: `pair of lungs`. The axiom pattern is:
 
  * X SubClassOf part_of some pair_of_Xs
  * {left,right} X SubClassOf X
@@ -104,7 +104,34 @@ thing as an X. The axiom pattern is:
 In general the class 'pair_of_Xs' can be omitted from the ontology for
 symmetric structures, although these sometimes included, particularly
 in cases where other ontologies create the pairing class.
- 
 
+## Inference
 
+A standard EL reasoner will produce results that are always *valid*. For example, a left `CA1 field of hippocampus` will be inferred to be a subclass of left `hippocampal field`, assuming these are defined appropriately (ie using an in_lateral_side_of axiom).
+
+However, inferences may not always be *complete*. If we have:
+
+```
+'left hippocampal field' = 'hippocampal field' and in_left_side_of some brain
+'hippocampal field' SubClassOf part_of some 'Ammons horn'
+'left Ammons horn' = 'Ammons horn' and in_left_side_of some brain
+```
+
+We do *not* get the inference:
+
+```
+'left hippocampal field' SubClassOf part_of some 'left Ammons horn'
+```
+
+Of course, this can be circumvented via:
+
+```
+'left hippocampal field' = 'hippocampal field' and in_left_side_of some 'Ammons horn'
+```
+
+But this introduces a new problem, namely that we are asserting the partonomy in two places -- if we need to change the partonomy at source we must manually change the partonomy in the compositional terms; this is precisely the kind of issue a reasoner is intended to circumvent.
+
+This is a known issue with basic reasoning.
+
+In this particular case, the issue could be circumvented by having an entirely automated template-based process for lateral structures. This would fix other issues of repetition, e.g. in synonyms.
 
