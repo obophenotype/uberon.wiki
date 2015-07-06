@@ -86,6 +86,22 @@ Note that the composite brain ontologies may be merged into composite-metazoan i
 
 Work is ongoing on the other ontologies - see [#609](https://github.com/obophenotype/uberon/issues/609)
 
+These are the current ontologies integrated. Each should have a corresponding [bridge axiom](http://uberon.github.io/downloads.html#bridge)
+
+ * mba - adult mouse brain
+ * dmba - developing mouse brain
+ * hba - adult human brain
+ * dhba - developing human brain
+ * pba - non-human primate brain
+
+### HBA and lateralization
+
+Note that for hba, the Allen structures are lateralized. For lateral structure, some combination of left, right or neutral is provided in the source. We choose neutral for the neutral uberon structures where available. Where hba provides l+r but no neutral, we select left. Of course, where the uberon class explicitly represents a left or right member, we select the appropriate one. 
+
+ * left: 167
+ * right: 1
+
+
 ## Integration with Neurolex
 
 Neurolex contains regions from multiple sources/atlases. Some of these are mapped to a generic brain representation (which came from NIF_GrossAnatomy, in NIFSTD, which is all currently represented in Uberon).
