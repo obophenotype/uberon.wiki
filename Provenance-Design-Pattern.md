@@ -153,8 +153,7 @@ example, the axiom in Uberon:
   'metaphysis of femur' SubClassOf part_of some 'diaphysis of femur'
 ``
 
-Is accompanied by an axiom annotation pointing to
-http://purl.obolibrary.org/obo/uberon/references/reference_0000032
+Is accompanied by an axiom annotation pointing to [Inferring-part-of-relationships](https://github.com/obophenotype/uberon/wiki/Inferring-part-of-relationships)
 
 ## Other annotation properties used
 
