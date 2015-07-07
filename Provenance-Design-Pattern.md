@@ -31,9 +31,10 @@ improvement.
 
 In OWL, a class axiom is a statement found in an ontology, such as:
 
-``
-  Class: 'scleral cartilage' SubClassOf: develops_from some 'neural crest'
-``
+```
+  Class: 'scleral cartilage'
+   SubClassOf: develops_from some 'neural crest'
+```
 
 We may wish to record the origin of this assertion (especially in the
 case of developmental relationships, which straddles the border
@@ -44,12 +45,12 @@ vocabulary.
 
 An annotation on an annotation looks like this in Manchester syntax:
 
-``
+```
   Class: 'scleral cartilage' 
     SubClassOf: 
       Annotation: source 'PMID:17051547'
       develops_from some 'neural crest'
-``
+```
 
 In Protege, the annotation is accessed via the '@' button next to the
 axiom. This symbol is colored if there exists any axioms for that
@@ -63,11 +64,11 @@ PMID).
 
 The above looks like this in obo-format:
 
-``
+```
   id: UBERON:0010289
   name: scleral cartilage
   relationship: develops_from UBERON:0002342 {source='PMID:17051547'} ! neural crest
-``
+```
 
 ## Provanence sources
 
@@ -129,7 +130,7 @@ articles. In this case, the URL is provided.
 
 For example, the Phenotype RCN neural crest meeting notes has this URL:
 
- * http://purl.obolibrary.org/obo/uberon/references/reference_0000002
+ * https://github.com/obophenotype/uberon/wiki/The-neural-crest
 
 ### Automated Inference
 
@@ -183,7 +184,7 @@ reference, although we may go back later and add evidence types/codes.
 This article describes how to record provenance about a relationship,
 not when and whether a curator should make a relationship. There are
 separate articles for this. See for example
-http://purl.obolibrary.org/obo/uberon/references/reference_0000023 -
+Evolutionary-variability-GCIs -
 which describes what to do for relationships that only hold for a
 subset of taxa.
 
