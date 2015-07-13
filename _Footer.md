@@ -1,1 +1,1 @@
-[uberon home page](http://uberon.org)
+Uberon is a multi-species anatomy ontology and knowledge base, find out more on the [home page](http://uberon.org)
