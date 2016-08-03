@@ -18,7 +18,7 @@ Uberon largely follows (and extends) the synonym model derived from OBO format. 
 
  * The subject (e.g. the OWL Class)
  * The synonym literal (a string)
- * A mandatory SCOPE assignment: EXACT, BROAD, NARROW, BROAD
+ * A mandatory SCOPE assignment: EXACT, BROAD, NARROW, RELATED
  * An optional synonym TYPE assignment. Example: ABBREVIATION, LATIN, PLURAL, ...
  * Zero or more pieces of provenance (e.g. a PMID or a class ID from another ontology or an ORCID)
  * language tag
