@@ -48,7 +48,12 @@ whole-organism structure called 'X'.
 We treat these as distinct, although both are subtypes of bfo
 'occurrents'. Again this can seem to lead to an increase in the number
 of terms, as we have both 'gastrulation' (GO) and 'gastrula stage'
-(Uberon). These are linked by the coincides_with relation.
+(Uberon). These are linked by the coincides_with relation from the uberon class.
+
+ * [GO:0007369](http://purl.obolibrary.org/obo/GO_0007369) ! gastrulation
+ * [UBERON:0000109](http://purl.obolibrary.org/obo/UBERON_0000109) ! gastrula stage
+
+(note: inter-ontology links may not be visible in ontobee)
 
 ## Relationship types
 
@@ -58,14 +63,12 @@ are based on work by Fabian Neuhaus and David Osumi-Sutherland and
 will be described in more detail in a subsequent publication. A brief
 overview is provided here.
 
-Stages are subdivided using the part_of relation. Each stage always
-has at least one subclass axiom (isa parent). This is typically to the
-parent `life cycle stage`.
+Stages are subdivided using the [BFO:0000050 part of](http://purl.obolibrary.org/obo/BFO_0000050) relation. Each stage always has at least one subclass axiom (isa parent). This is typically to the
+parent [life cycle stage]((http://purl.obolibrary.org/obo/UBERON_0000105).
 
-Stages are ordered in succession via the preceded_by relation (MAY
-CHANGE TO starts_at_end_of). Note the distinction between direct and
-transitive precedence. An adult stage is always preceded by an
-embryonic stage, but it need not be *directly* preceded by this stage.
+Stages are ordered in succession via the [immediately preceded by](http://purl.obolibrary.org/obo/RO_0002087) relation when we know there are no intervening stages. In a general ontology like Uberon way sometimes want to be more open, e.g.
+
+An adult stage is always [preceded by](http://purl.obolibrary.org/obo/BFO_0000062) an embryonic stage - we can only say immediately preceded when we are talking about specific taxa, e.g amniotes (in other taxa there may be intervening larvals stages)
 
 ## Core generic classes
 
