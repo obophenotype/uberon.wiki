@@ -37,12 +37,7 @@ We have two disjoint hierarchies for stages and structures:
    * [UBERON:0000477](http://purl.obolibrary.org/obo/UBERON_0000477) ! anatomical cluster
 
 
- This has
-certain consequences that are not ideal for everyone. For example, we
-have distinct classes for `larva` and `larva stage` - other
-ontologies may conflate these.
-
-There is also an increase in the number of relationship types used.
+Note that this means we have different classes for [larval stage](http://purl.obolibrary.org/obo/UBERON_0000069) and [larva](http://purl.obolibrary.org/obo/UBERON_0002548), with the former representing a division of the timeline and the animal, and the latter representing the actual structure.
 
 To avoid confusion we use strict terminological rules, with all stage
 classes having a label such as 'X stage', corresponding to a
