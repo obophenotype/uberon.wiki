@@ -22,6 +22,8 @@ and contributing ontologies.
 
 This extends on some of what is described in the section "stages" in the [uberon paper](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2012-13-1-r5)
 
+See also: https://github.com/obophenotype/developmental-stage-ontologies/
+
 ## Distinction between stages and anatomical structures
 
 We have two disjoint hierarchies for stages and structures:
