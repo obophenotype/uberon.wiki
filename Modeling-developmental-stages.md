@@ -24,7 +24,20 @@ This extends on some of what is described in the section "stages" in the [uberon
 
 ## Distinction between stages and anatomical structures
 
-We have two disjoint hierarchies for stages and structures. This has
+We have two disjoint hierarchies for stages and structures:
+
+ * [UBERON:0000000](http://purl.obolibrary.org/obo/UBERON_0000000) ! processual entity
+   * [UBERON:0000105](http://purl.obolibrary.org/obo/UBERON_0000105) ! life cycle stage
+     * [UBERON:0000066](http://purl.obolibrary.org/obo/UBERON_0000066) ! fully formed stage
+     * [UBERON:0000068](http://purl.obolibrary.org/obo/UBERON_0000068) ! embryo stage
+     * ...
+ * [UBERON:0001062](http://purl.obolibrary.org/obo/UBERON_0001062) ! anatomical entity  
+   * [UBERON:0000465](http://purl.obolibrary.org/obo/UBERON_0000465) ! material anatomical entity
+   * [UBERON:0000466](http://purl.obolibrary.org/obo/UBERON_0000466) ! immaterial anatomical entity
+   * [UBERON:0000477](http://purl.obolibrary.org/obo/UBERON_0000477) ! anatomical cluster
+
+
+ This has
 certain consequences that are not ideal for everyone. For example, we
 have distinct classes for `larva` and `larva stage` - other
 ontologies may conflate these.
