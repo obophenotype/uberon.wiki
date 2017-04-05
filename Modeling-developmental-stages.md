@@ -15,12 +15,12 @@ Date: 2012
 Document Type: ontology_design_pattern
 
 ## Abstract
-...
-
 
 This document describes how developmental and life cycle stages are
 represented in Uberon. It is intended for users, ontology developers,
 and contributing ontologies.
+
+This extends on some of what is described in the section "stages" in the [uberon paper](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2012-13-1-r5)
 
 ## Distinction between stages and anatomical structures
 
