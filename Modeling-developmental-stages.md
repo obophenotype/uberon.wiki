@@ -64,7 +64,7 @@ will be described in more detail in a subsequent publication. A brief
 overview is provided here.
 
 Stages are subdivided using the [BFO:0000050 part of](http://purl.obolibrary.org/obo/BFO_0000050) relation. Each stage always has at least one subclass axiom (isa parent). This is typically to the
-parent [life cycle stage]((http://purl.obolibrary.org/obo/UBERON_0000105).
+parent [life cycle stage](http://purl.obolibrary.org/obo/UBERON_0000105).
 
 Stages are ordered in succession via the [immediately preceded by](http://purl.obolibrary.org/obo/RO_0002087) relation when we know there are no intervening stages. In a general ontology like Uberon way sometimes want to be more open, e.g.
 
