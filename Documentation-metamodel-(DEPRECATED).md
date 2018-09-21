@@ -4,6 +4,10 @@ Authors and contributors:
 
  * Chris Mungall (author)
 
+Status:
+
+ * __DEPRECATED__
+
 Date: 2012
 
 Document Type: metadata_description
