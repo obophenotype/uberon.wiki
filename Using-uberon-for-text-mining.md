@@ -164,4 +164,4 @@ For historic reasons, many synonym types (e.g. ABBREVIATION) are annoyingly IN A
 
 ## See also
 
- * (http://www.biomedcentral.com/1471-2105/10/125)[http://www.biomedcentral.com/1471-2105/10/125]
+ * [http://www.biomedcentral.com/1471-2105/10/125](http://www.biomedcentral.com/1471-2105/10/125)
