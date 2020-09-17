@@ -9,10 +9,9 @@ Contributing editors see README-contributing-editors.txt
 Do you have an ID range in the idranges file (uberon-idranges.owl), in the src/ontology/ directory)? If not, Chris, David, or Nicole can add one for you.
 
 Ensure that you have Protege configured to generate new URIs in your own range. Note that if you edit multiple files, **you need to check this every time** to ensure that the proper settings are in place. Uberon URIs should look like this:
-http://purl.obolibrary.org/obo/UBERON_0000061
-Do a test to ensure that the ID generator is working properly.
+http://purl.obolibrary.org/obo/UBERON_0000061.
 
-A word of caution about Protege auto-id functionality. Protege will allow reuse of a URI in your range according to the numbering scheme. It will keep track of what you did during last session, but *does not check* for use of the URI before assigning it. Therefore, if you switched between editing another ontology, or added any IDs in your range prior to the switch to OWL, Protege will not know not to start from the beginning. Some tips below to check to see where you are in your range. **Note: if you only edit the UBERON and do not edit other ontologies, you will only need to set this up once, Protege will remember your last ID between sessions.**
+A word of caution about Protege auto-id functionality. Protege will allow reuse of a URI in your range according to the numbering scheme. It will keep track of what you did during last session, but *does not check* for use of the URI before assigning it. Therefore, if you switched between editing another ontology, Protege will not know not to start from the beginning. Some tips below to check to see where you are in your range. **Note: if you only edit the UBERON and do not edit other ontologies, you will only need to set this up once, Protege will remember your last ID between sessions.**
 
 ### Setting your Protege Preferences
 
