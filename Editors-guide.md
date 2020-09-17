@@ -31,7 +31,7 @@ Protege should then remember your last used ID on the computer you are currently
 2. Go to Protege->Preferences, **New Entities Metadata** tab (in the upper left).
  * Tick the box Annotate new entities with creator (user)
  * Creator property: http://www.geneontology.org/formats/oboInOwl#created_by
- * Creator value: Use ORCID (note, you will need to register with ORCID, if you have not already ([www.orcid.org](www.orcid.org))
+ * Creator value: Use ORCID (note, you will need to register with ORCID, if you have not already ([orcid.org](https://orcid.org/))
  * Date property: http://purl.org/dc/elements/1.1/date
  * Date value format: ISO-8601
 
